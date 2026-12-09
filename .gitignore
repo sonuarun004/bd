@@ -11,3 +11,9 @@ helix-importer-ui
 # Ensure these files are tracked
 !CLAUDE.md
 !AGENTS.md
+
+# scraped source snapshots (local migration input only)
+tools/importer/bd-snapshots/
+
+# licensed BD web fonts (FS Albert Pro): kept local, not published to the public repo
+fonts/fs-albert-pro-*

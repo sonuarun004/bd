@@ -1,0 +1,29 @@
+{
+  "variantName": "cards-profile",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Grid of square headshots with linked name and job title, LOAD MORE | Same as s9-q2 (reused on this page)",
+  "contentPattern": "bd-content-card-list: 16 people, each headshot + name linked to /en-us/about-bd/our-company/<person> + job title; LOAD MORE | bd-content-card-list: 12 directors, headshot + linked name + role; LOAD MORE",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://www.bd.com/en-us/about-bd",
+  "ueFields": [
+    "image",
+    "imageAlt",
+    "title",
+    "link",
+    "role"
+  ],
+  "sectionMetadata": [
+    {
+      "tab": "leadership",
+      "style": "split"
+    },
+    {
+      "tab": "boardofdirectors",
+      "style": "split"
+    }
+  ],
+  "usage": "One row per person: headshot | name | profile page link | role (job title). The block shows 8 cards and reveals 8 more per Load More click (behaviour, not authored).",
+  "reuseGuidance": "Use for leadership, board or team listings. Reuse on every people grid; Load More appears automatically beyond 8 people."
+}

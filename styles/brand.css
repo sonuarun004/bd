@@ -1,0 +1,60 @@
+/* BD brand tokens, extracted from https://www.bd.com/en-us/about-bd */
+:root {
+  /* colors */
+  --background-color: #fff;
+  --text-color: #060a3d; /* BD navy: body copy and headings */
+  --text-color-strong: #030418;
+  --link-color: #044ed7; /* inline text links */
+  --link-hover-color: #0a58ca;
+  --light-color: #f8f7f7; /* light-grey bands */
+  --dark-color: #060a3d;
+  --brand-blue: #1660b0;
+  --brand-orange: #ff6e00;
+  --border-color: #d9d9d9;
+
+  /* fonts */
+  --body-font-family: fs-albert-pro, fs-albert-pro-fallback, arial, sans-serif;
+  --heading-font-family: fs-albert-pro, fs-albert-pro-fallback, arial, sans-serif;
+  --body-font-weight: 300;
+  --heading-font-weight: 700;
+
+  /* body sizes */
+  --body-font-size-m: 16px;
+  --body-font-size-s: 14px;
+  --body-font-size-xs: 12px;
+  --body-line-height: 1.5;
+  --body-letter-spacing: 0.0168em;
+
+  /* heading sizes (mobile) */
+  --heading-font-size-xxl: 28px;
+  --heading-font-size-xl: 22px;
+  --heading-font-size-l: 18px;
+  --heading-font-size-m: 17px;
+  --heading-font-size-s: 16px;
+  --heading-font-size-xs: 14px;
+  --heading-letter-spacing: 0.0216em;
+
+  /* spacing */
+  --section-padding-block: 40px;
+  --section-padding-inline: 24px;
+  --content-max-width: 1376px; /* 1280px content + 48px side padding (source) */
+
+  /* nav height */
+  --nav-height: 72px;
+}
+
+@media (width >= 900px) {
+  :root {
+    --body-font-size-m: 16px;
+    --body-font-size-s: 14px;
+    --body-font-size-xs: 12px;
+    --heading-font-size-xxl: 36px;
+    --heading-font-size-xl: 24px;
+    --heading-font-size-l: 20px;
+    --heading-font-size-m: 17px;
+    --heading-font-size-s: 16px;
+    --heading-font-size-xs: 14px;
+    --section-padding-block: 60px;
+    --section-padding-inline: 48px;
+  }
+}

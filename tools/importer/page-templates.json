@@ -1,0 +1,194 @@
+{
+  "metadata": {
+    "projectType": "xwalk"
+  },
+  "templates": [
+    {
+      "name": "about-bd",
+      "urls": [
+        "https://www.bd.com/en-us/about-bd"
+      ],
+      "representativeUrl": "https://www.bd.com/en-us/about-bd",
+      "description": "Corporate landing page: spotlight hero, section-driven tabs (About BD, Segments, Leadership, Board of Directors) with icon cards, timeline accordion, text carousel, alternating image cards and profile cards.",
+      "urlPattern": "/en-us/*",
+      "blocks": [
+        {
+          "name": "hero-split",
+          "instances": [
+            ".bd-spotlight-new"
+          ]
+        },
+        {
+          "name": "tabs-sections",
+          "instances": [
+            ".bd-tabs .cmp-tabs__tablist"
+          ]
+        },
+        {
+          "name": "cards-icon",
+          "instances": [
+            ".bd-values-mission-list .bd-value-list__list-container"
+          ]
+        },
+        {
+          "name": "accordion-timeline",
+          "instances": [
+            ".bd-accordian-faq"
+          ]
+        },
+        {
+          "name": "carousel-text",
+          "instances": [
+            ".bd-custom-carousel .bd-custom-carousel-container"
+          ]
+        },
+        {
+          "name": "cards-alternating",
+          "instances": [
+            "div.cmp-tabs__tabpanel#segments .cmp-container-responsive > div:has(> .consolidated-image-card)"
+          ]
+        },
+        {
+          "name": "cards-profile",
+          "instances": [
+            ".bd-content-card-list"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "s1-hero",
+          "name": "Hero",
+          "selector": [
+            ".bd-spotlight-new"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-split"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "s2-tabs",
+          "name": "Tabs",
+          "selector": [
+            ".bd-tabs .cmp-tabs__tablist"
+          ],
+          "style": null,
+          "blocks": [
+            "tabs-sections"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "s3-our-company",
+          "name": "Our Company (tab aboutbd)",
+          "selector": [
+            "div.cmp-tabs__tabpanel#aboutbd .bd-container__simple-image > .bd-container.bd-container-default-spacing:not(.bd-container__grey)"
+          ],
+          "style": "split",
+          "blocks": [],
+          "defaultContent": [
+            ".bd-product-page-heading",
+            ".cmp-text"
+          ]
+        },
+        {
+          "id": "s4-ethics",
+          "name": "Ethics and Compliance (tab aboutbd)",
+          "selector": [
+            "div.cmp-tabs__tabpanel#aboutbd .bd-container__simple-image:not(#value) > .bd-container.bd-container__grey.bd-container-default-spacing"
+          ],
+          "style": "light-grey, split",
+          "blocks": [],
+          "defaultContent": [
+            ".bd-product-page-heading",
+            ".cmp-text"
+          ]
+        },
+        {
+          "id": "s5-values",
+          "name": "Our Values (tab aboutbd)",
+          "selector": [
+            "div.cmp-tabs__tabpanel#aboutbd #value > .bd-values-mission-list"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-icon"
+          ],
+          "defaultContent": [
+            ".bd-value-list__container > h1"
+          ]
+        },
+        {
+          "id": "s6-history",
+          "name": "BD: A history of innovation (tab aboutbd)",
+          "selector": [
+            "div.cmp-tabs__tabpanel#aboutbd #value > .bd-container__grey"
+          ],
+          "style": "light-grey, split",
+          "blocks": [
+            "accordion-timeline"
+          ],
+          "defaultContent": [
+            ".bd-container__heading-width"
+          ]
+        },
+        {
+          "id": "s7-honors",
+          "name": "Honors and Recognition (tab aboutbd)",
+          "selector": [
+            "div.cmp-tabs__tabpanel#aboutbd .bd-container.responsivegrid:has(> .cmp-container > .bd-custom-carousel)"
+          ],
+          "style": null,
+          "blocks": [
+            "carousel-text"
+          ],
+          "defaultContent": [
+            ".bd-custom-carousel_header .bd-custom-carousel_heading"
+          ]
+        },
+        {
+          "id": "s8-segments",
+          "name": "Segments (tab segments)",
+          "selector": [
+            "div.cmp-tabs__tabpanel#segments"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-alternating"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "s9-leadership",
+          "name": "Executive Leadership (tab leadership)",
+          "selector": [
+            "div.cmp-tabs__tabpanel#leadership"
+          ],
+          "style": "split",
+          "blocks": [
+            "cards-profile"
+          ],
+          "defaultContent": [
+            ".bd-product-page-heading"
+          ]
+        },
+        {
+          "id": "s10-board",
+          "name": "Board of Directors (tab boardofdirectors)",
+          "selector": [
+            "div.cmp-tabs__tabpanel#boardofdirectors"
+          ],
+          "style": "split",
+          "blocks": [
+            "cards-profile"
+          ],
+          "defaultContent": [
+            ".bd-product-page-heading"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+/*
+ * hero-split: values from source .bd-spotlight-new (bd-spotlight__height-372,
+ * bd-spotlight__container-left-627). Source breakpoints: 768 / 1024 / 1200 / 1440.
+ */
+.hero-split-container .hero-split-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+.hero-split {
+  display: flex;
+  flex-direction: column;
+  color: var(--text-color);
+}
+
+/* blue title panel */
+.hero-split .hero-split-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  min-height: 130px;
+  padding: 40px 30.08px;
+  background-color: #044ed7;
+  color: #fff;
+}
+
+.hero-split .hero-split-content h1 {
+  margin: 0;
+  color: #fff;
+  font-family: var(--heading-font-family);
+  font-size: 21px;
+
+  /*
+   * source: FS Albert Pro Light (single 'normal' face) synthesized to 700/600.
+   * Light keeps identical glyph widths; the stroke reproduces Chrome's fake-bold outset.
+   */
+  font-weight: 300;
+  line-height: 42px;
+  letter-spacing: normal;
+  white-space: pre-wrap;
+  -webkit-text-stroke: 0.037em currentcolor;
+}
+
+/* orange band with the right-rounded photo */
+.hero-split .hero-split-media {
+  box-sizing: border-box;
+  height: 210px;
+  padding: 0 30px 0 0;
+  background-color: var(--brand-orange);
+  line-height: 0;
+}
+
+.hero-split .hero-split-media > div,
+.hero-split .hero-split-media p,
+.hero-split .hero-split-media picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+.hero-split .hero-split-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+  border-radius: 0 238.88px 238.88px 0;
+}
+
+@media (width >= 768px) {
+  .hero-split {
+    display: grid;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+    height: 244px;
+  }
+
+  .hero-split .hero-split-content,
+  .hero-split .hero-split-media {
+    grid-area: 1 / 1;
+  }
+
+  .hero-split .hero-split-content {
+    justify-content: center;
+    width: 52.21%;
+    min-height: 0;
+    padding: 36.96px 90px 36.96px 30px;
+    border-radius: 0 238.88px 238.88px 0;
+  }
+
+  .hero-split .hero-split-content h1 {
+    font-size: 23px;
+    letter-spacing: 0.8832px;
+    -webkit-text-stroke-width: 0.036em;
+  }
+
+  .hero-split .hero-split-media {
+    height: 100%;
+    min-height: 0;
+    padding: 0 24px 0 171px;
+  }
+
+  .hero-split.hero-split-no-media {
+    display: flex;
+  }
+
+  .hero-split.hero-split-no-media .hero-split-content {
+    width: 100%;
+    border-radius: 0;
+  }
+}
+
+@media (width >= 1024px) {
+  .hero-split {
+    height: 304px;
+  }
+
+  .hero-split .hero-split-content {
+    width: 42.58%;
+    padding: 74.88px 80px 74.88px 48px;
+  }
+
+  .hero-split .hero-split-media {
+    padding: 0 48px 0 0;
+  }
+
+  .hero-split .hero-split-media picture {
+    width: 800px;
+    max-width: 100%;
+    margin-left: auto;
+  }
+}
+
+@media (width >= 1200px) {
+  .hero-split .hero-split-media picture {
+    width: 956px;
+  }
+}
+
+@media (width >= 1440px) {
+  .hero-split {
+    max-width: 1440px;
+    height: 372px;
+    margin: 0 auto;
+  }
+
+  .hero-split .hero-split-content {
+    width: 43.51%;
+    padding: 73.92px 144px 73.92px 80px;
+  }
+
+  .hero-split .hero-split-content h1 {
+    font-size: 38px;
+    line-height: 57px;
+    letter-spacing: normal;
+    white-space: normal;
+    -webkit-text-stroke-width: 0.031em;
+  }
+
+  .hero-split .hero-split-media {
+    padding-right: 80px;
+  }
+}

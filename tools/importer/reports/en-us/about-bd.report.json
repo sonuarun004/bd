@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.bd.com/en-us/about-bd",
+  "path": "en-us/about-bd",
+  "timestamp": "2026-12-09T17:09:13.588Z",
+  "title": "Our Company | BD",
+  "template": "about-bd",
+  "blocks": [
+    "hero-split",
+    "tabs-sections",
+    "cards-icon",
+    "accordion-timeline",
+    "carousel-text",
+    "cards-alternating",
+    "cards-profile",
+    "cards-profile"
+  ],
+  "importScript": "5c00fe04e53d"
+}

@@ -1,0 +1,184 @@
+/* carousel-text: source .bd-custom-carousel (Honors and Recognition) */
+.carousel-text {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* navigation: prev arrow, page dots, next arrow (source .arrow-dots, hidden below 768px) */
+.carousel-text .carousel-text-nav {
+  display: none;
+}
+
+.carousel-text .carousel-text-prev,
+.carousel-text .carousel-text-next {
+  position: relative;
+  flex: none;
+  width: 24px;
+  height: 36px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--text-color);
+  cursor: pointer;
+}
+
+.carousel-text .carousel-text-prev::after,
+.carousel-text .carousel-text-next::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  border-top: 2px solid currentcolor;
+  border-left: 2px solid currentcolor;
+}
+
+.carousel-text .carousel-text-prev::after {
+  transform: translate(-25%, -50%) rotate(-45deg);
+}
+
+.carousel-text .carousel-text-next::after {
+  transform: translate(-75%, -50%) rotate(135deg);
+}
+
+.carousel-text .carousel-text-prev:disabled,
+.carousel-text .carousel-text-next:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.carousel-text .carousel-text-indicators {
+  display: flex;
+  align-items: center;
+  margin: 0 10px;
+  padding: 0;
+  list-style: none;
+}
+
+.carousel-text .carousel-text-indicators li {
+  display: flex;
+  margin: 0 5px;
+}
+
+.carousel-text .carousel-text-indicators button {
+  box-sizing: border-box;
+  width: 10px;
+  height: 10px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #000;
+  border-radius: 100%;
+  background: none;
+  cursor: pointer;
+}
+
+.carousel-text .carousel-text-indicators button[aria-current='true'] {
+  background-color: #000;
+}
+
+/* slides track: one slide + peek on mobile (source centerMode 20% right padding) */
+.carousel-text .carousel-text-slides {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 80%;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.carousel-text .carousel-text-slides::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-text .carousel-text-slide {
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding-top: 10px;
+}
+
+.carousel-text .carousel-text-slide p {
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+}
+
+/* category tag (source .bd-content-card__tag: heading-b, uppercase) */
+.carousel-text .carousel-text-slide-label {
+  padding-top: 20px;
+  font-family: var(--heading-font-family);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: var(--text-color);
+}
+
+/* award title (source .bd-content-card__body p: primary-body) */
+.carousel-text .carousel-text-slide-title,
+.carousel-text .carousel-text-slide-body {
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  font-weight: var(--body-font-weight);
+  line-height: 24px;
+  letter-spacing: 0.0192em;
+  color: var(--text-color);
+}
+
+@media (width >= 600px) {
+  .carousel-text .carousel-text-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    align-self: flex-end;
+    height: 36px;
+  }
+
+  .carousel-text .carousel-text-nav[hidden] {
+    display: none;
+  }
+
+  /* when the section heading precedes the block, sit the nav on the heading row */
+  .default-content-wrapper + .carousel-text-wrapper .carousel-text-nav {
+    position: absolute;
+    right: 0;
+    bottom: 100%;
+    margin-bottom: 7px;
+  }
+
+  .carousel-text .carousel-text-slides {
+    grid-auto-columns: calc((100% - 32px) / 2);
+    gap: 32px;
+  }
+}
+
+@media (width >= 900px) {
+  .carousel-text .carousel-text-slides {
+    grid-auto-columns: calc((100% - 96px) / 4);
+  }
+
+  .carousel-text .carousel-text-slide-label {
+    padding-top: 40px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .carousel-text .carousel-text-slide-title,
+  .carousel-text .carousel-text-slide-body {
+    font-size: 18px;
+    line-height: 27px;
+    letter-spacing: 0.0216em;
+  }
+}

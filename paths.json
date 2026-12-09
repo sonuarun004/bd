@@ -1,0 +1,9 @@
+{
+  "mappings": [
+    "/content/bectondickinson/:/",
+    "/content/bectondickinson/redirects:/redirects.json"
+  ],
+  "includes": [
+    "/content/bectondickinson/"
+  ]
+}

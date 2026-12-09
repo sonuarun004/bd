@@ -1,0 +1,22 @@
+{
+  "variantName": "cards-icon",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Small grey tiles with dark top border, circular line icon and one short text line",
+  "contentPattern": "bd-values-mission-list: 3 value items (icon + text): We do what is right / We are accountable for outcomes / We help each other be great",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://www.bd.com/en-us/about-bd",
+  "ueFields": [
+    "image",
+    "imageAlt",
+    "text"
+  ],
+  "sectionMetadata": [
+    {
+      "tab": "aboutbd"
+    }
+  ],
+  "usage": "One row per tile: icon image | short text (values, principles, features).",
+  "reuseGuidance": "Use for small icon + text tiles. Use cards-alternating for large photo cards and cards-profile for people."
+}

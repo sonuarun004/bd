@@ -1,0 +1,21 @@
+{
+  "variantName": "carousel-text",
+  "baseBlock": "carousel",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Text-only slides, several per view, uppercase tag above title, arrows + dots in the header",
+  "contentPattern": "bd-custom-carousel of bd-content-card: 6 unique slides (slick clones excluded): tag(s) + award title, no image, no link",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://www.bd.com/en-us/about-bd",
+  "ueFields": [
+    "label",
+    "title"
+  ],
+  "sectionMetadata": [
+    {
+      "tab": "aboutbd"
+    }
+  ],
+  "usage": "One row per slide: label (category tag, e.g. Environment, Social and Governance) | title (award or item name). Text only, no image. Several slides are visible per view with previous/next and dot navigation.",
+  "reuseGuidance": "Use for scrolling lists of awards, recognitions or short text items. Use a media carousel when slides need images."
+}

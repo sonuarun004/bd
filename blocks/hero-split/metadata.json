@@ -1,0 +1,19 @@
+{
+  "variantName": "hero-split",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Rounded blue text panel with H1 on the left, photo on the right",
+  "contentPattern": "bd-spotlight-new: H1 \"Advancing the world of health(TM)\" + hero photo bd_our_company_hero_image_984x372.jpg",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://www.bd.com/en-us/about-bd",
+  "ueFields": [
+    "image",
+    "imageAlt",
+    "title",
+    "titleType"
+  ],
+  "sectionMetadata": [],
+  "usage": "Page-top banner: a text panel with the page H1 beside a photo. One row per field: image, then title.",
+  "reuseGuidance": "Use for any landing page intro with a single heading and a photo. Use plain hero for full-bleed background images."
+}

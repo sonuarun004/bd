@@ -1,0 +1,154 @@
+/*
+ * cards-alternating: stacked full-width image cards (source .consolidated-image-card
+ * .bd-image-card__bg-grey). Values from source computed styles at 390px and 1440px.
+ */
+.cards-alternating > ul,
+.cards-alternating > .prosemirror-editor > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* .bd-image-card__wrapper: grey card, image on top on mobile */
+.cards-alternating .cards-alternating-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  background-color: var(--light-color);
+  color: var(--text-color-strong);
+}
+
+/* image: 4:3 minimum (grows with taller copy on desktop), cover */
+.cards-alternating .cards-alternating-card-image {
+  position: relative;
+  line-height: 0;
+}
+
+.cards-alternating .cards-alternating-card-image::before {
+  content: "";
+  display: block;
+  padding-top: 75%;
+}
+
+.cards-alternating .cards-alternating-card-image p,
+.cards-alternating .cards-alternating-card-image picture {
+  margin: 0;
+}
+
+.cards-alternating .cards-alternating-card-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* .bd-image-card__content */
+.cards-alternating .cards-alternating-card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px 46px;
+}
+
+/* .bd-image-card__heading p (heading-b) */
+.cards-alternating .cards-alternating-card-body h3 {
+  margin: 0 0 10px;
+  color: var(--text-color-strong);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 33px;
+  letter-spacing: 0.8448px;
+}
+
+/* .bd-image-card__details (primary-body = FS Albert Pro Light) */
+.cards-alternating .cards-alternating-card-body p {
+  margin: 0;
+  color: var(--text-color-strong);
+  font-size: 16px;
+  font-weight: var(--body-font-weight);
+  line-height: 24px;
+  letter-spacing: 0.3072px;
+}
+
+/* "BUSINESS UNITS" label: source spacer <p>&nbsp;</p> (44px) + padding 10px 0, margin-bottom 10px */
+.cards-alternating .cards-alternating-card-body p:has(> strong:only-child) {
+  margin: 44px 0 10px;
+  padding: 10px 0;
+}
+
+.cards-alternating .cards-alternating-card-body strong {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 24px; /* source label line box (span 21px inside a 24px <b>) */
+  letter-spacing: 1.6px;
+}
+
+.cards-alternating .cards-alternating-card-body ul {
+  margin: 0;
+  padding: 0 0 0 16px;
+  list-style: disc outside;
+  color: var(--text-color-strong);
+  font-size: 14px;
+  font-weight: var(--body-font-weight);
+  line-height: 20.8px;
+  letter-spacing: 0.2352px;
+}
+
+.cards-alternating .cards-alternating-card-body li {
+  margin: 0;
+}
+
+@media (width >= 900px) {
+  .cards-alternating .cards-alternating-card {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+  }
+
+  .cards-alternating .cards-alternating-card.cards-alternating-card-no-image {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* even cards: image on the right (source .bd-image-card__rightimage, row-reverse) */
+  .cards-alternating .cards-alternating-card:nth-child(even) .cards-alternating-card-image {
+    order: 2;
+  }
+
+  .cards-alternating .cards-alternating-card-body {
+    padding: 32px 64px;
+  }
+
+  /*
+   * source: primary-body (Light face only) at 600, i.e. synthetic-bold Light.
+   * Visually that matches the Regular face, not Bold.
+   */
+  .cards-alternating .cards-alternating-card-body h3 {
+    margin-bottom: 20px;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 48px;
+    letter-spacing: 1.2288px;
+  }
+
+  .cards-alternating .cards-alternating-card-body p {
+    font-size: 18px;
+    line-height: 27px;
+    letter-spacing: 0.3888px;
+  }
+
+  .cards-alternating .cards-alternating-card-body p:has(> strong:only-child) {
+    margin-top: 47px;
+  }
+
+  .cards-alternating .cards-alternating-card-body strong {
+    font-size: 16px;
+    line-height: 27px;
+  }
+
+  .cards-alternating .cards-alternating-card-body ul {
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.2688px;
+  }
+}

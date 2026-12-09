@@ -33,8 +33,23 @@
             {
               "name": "Highlight",
               "value": "highlight"
+            },
+            {
+              "name": "Light Grey",
+              "value": "light-grey"
+            },
+            {
+              "name": "Split (heading left, content right)",
+              "value": "split"
             }
           ]
+        },
+        {
+          "component": "text",
+          "name": "tab",
+          "label": "Tab Panel Id",
+          "description": "Places this section in the Tabs Sections panel with this id (e.g. aboutbd)",
+          "valueType": "string"
         }
       ]
     }
@@ -50,7 +65,14 @@
         "hero",
         "cards",
         "columns",
-        "fragment"
+        "fragment",
+        "hero-split",
+        "tabs-sections",
+        "cards-icon",
+        "accordion-timeline",
+        "carousel-text",
+        "cards-alternating",
+        "cards-profile"
       ]
     }
   ]

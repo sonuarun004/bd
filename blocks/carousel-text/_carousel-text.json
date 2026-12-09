@@ -1,0 +1,63 @@
+{
+  "definitions": [
+    {
+      "title": "Carousel Text",
+      "id": "carousel-text",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block",
+            "template": {
+              "name": "Carousel Text",
+              "filter": "carousel-text"
+            }
+          }
+        }
+      }
+    },
+    {
+      "title": "Carousel Text Item",
+      "id": "carousel-text-item",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block/item",
+            "template": {
+              "name": "Carousel Text Item",
+              "model": "carousel-text-item"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "carousel-text-item",
+      "fields": [
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "label",
+          "label": "Label (category tag)",
+          "value": ""
+        },
+        {
+          "component": "text",
+          "valueType": "string",
+          "name": "title",
+          "label": "Title",
+          "value": ""
+        }
+      ]
+    }
+  ],
+  "filters": [
+    {
+      "id": "carousel-text",
+      "components": [
+        "carousel-text-item"
+      ]
+    }
+  ]
+}

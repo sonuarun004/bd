@@ -1,0 +1,16 @@
+{
+  "type": "xwalk",
+  "sites": {
+    "bd": {
+      "libraryUrl": "https://main--sta-xwalk-boilerplate--aemysites.aem.page/tools/sidekick/library.json",
+      "previewOrg": "sonuarun004",
+      "previewSite": "bd",
+      "contentHostUrl": "author-p9652-e115365.adobeaemcloud.com",
+      "aemSitePath": "/content/bectondickinson",
+      "aemAssetsFolderPath": "/content/dam/bectondickinson",
+      "aemSiteName": "bectondickinson",
+      "aemSiteTitle": "Becton-Dickinson",
+      "botProtected": true
+    }
+  }
+}

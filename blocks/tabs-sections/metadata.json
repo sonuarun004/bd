@@ -1,0 +1,17 @@
+{
+  "variantName": "tabs-sections",
+  "baseBlock": "tabs",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Full-width grey tab bar, orange active indicator; panels assembled from following sections tagged tab=<id>",
+  "contentPattern": "bd-tabs: tab list with labels About BD, Segments, Leadership, Board of Directors (panel ids aboutbd, segments, leadership, boardofdirectors)",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://www.bd.com/en-us/about-bd",
+  "ueFields": [
+    "label",
+    "panelId"
+  ],
+  "sectionMetadata": [],
+  "usage": "One row per tab: label | panelId. Author each panel as normal sections placed after the tabs section and set their section metadata Tab to the panel id; the block moves those sections into the matching panel at render time. #<panelId> in the URL selects a tab.",
+  "reuseGuidance": "Use when tab panels must contain blocks (cards, accordion, carousel). Panels never nest blocks inside block cells; every panel section stays independently authorable."
+}

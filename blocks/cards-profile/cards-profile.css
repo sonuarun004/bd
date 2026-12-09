@@ -1,0 +1,178 @@
+/*
+ * cards-profile: headshot grid (source .bd-content-card-list).
+ * Values from source computed styles; source breakpoints 768/1024/1440
+ * map to 600/900/1200 here.
+ */
+.cards-profile ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 315px);
+  gap: 40px 0;
+}
+
+.cards-profile .cards-profile-card[hidden] {
+  display: none;
+}
+
+.cards-profile .cards-profile-card {
+  display: block;
+  margin: 0;
+}
+
+/* square headshot (source .bd-content-card-list__background) */
+.cards-profile .cards-profile-card-image {
+  line-height: 0;
+  border-radius: 4px;
+}
+
+.cards-profile .cards-profile-card-image p,
+.cards-profile .cards-profile-card-image picture {
+  display: block;
+  margin: 0;
+}
+
+.cards-profile .cards-profile-card-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+.cards-profile .cards-profile-card-body {
+  color: var(--text-color);
+  text-align: left;
+}
+
+.cards-profile .cards-profile-card-body :is(h1, h2, h3, h4, h5, h6, p) {
+  margin: 0;
+}
+
+/* linked name (source .bd-content-card-list__heading, heading-b) */
+.cards-profile .cards-profile-card-title {
+  margin-top: 20px;
+}
+
+.cards-profile .cards-profile-card-title :is(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--heading-font-family);
+  font-size: 18px;
+  font-weight: var(--heading-font-weight);
+  line-height: 1.5;
+  letter-spacing: 0.0216em;
+  color: var(--text-color);
+}
+
+.cards-profile .cards-profile-card-title a:any-link {
+  color: var(--link-color);
+  font-weight: inherit;
+  text-decoration: none;
+}
+
+.cards-profile .cards-profile-card-title a:hover {
+  color: var(--link-hover-color);
+  text-decoration: underline;
+}
+
+/* job title (source .bd-content-card-list__description, primary-body; display: contents, no gap) */
+.cards-profile .cards-profile-card-role,
+.cards-profile .cards-profile-card-role p {
+  font-family: var(--body-font-family);
+  font-size: 16px;
+  font-weight: var(--body-font-weight);
+  line-height: 1.5;
+  letter-spacing: 0.0192em;
+  color: var(--text-color);
+}
+
+/* load more (source #bd-content-card-list__loadmore) */
+.cards-profile .cards-profile-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.cards-profile .cards-profile-load-more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 308px;
+  max-width: 100%;
+  height: 45px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--text-color);
+  border-radius: 4px;
+  background: none;
+  color: var(--text-color);
+  font-family: var(--heading-font-family);
+  font-size: 14px;
+  font-weight: var(--heading-font-weight);
+  line-height: 1.5;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.cards-profile .cards-profile-load-more:focus-visible {
+  outline: 2px solid var(--link-color);
+  outline-offset: 2px;
+}
+
+@media (width >= 600px) {
+  .cards-profile ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 30px;
+  }
+
+  .cards-profile .cards-profile-card-role,
+  .cards-profile .cards-profile-card-role p {
+    font-size: 14px;
+    letter-spacing: 0.0168em;
+  }
+
+  .cards-profile .cards-profile-actions {
+    margin-top: 40px;
+  }
+
+  .cards-profile .cards-profile-load-more {
+    width: 148px;
+  }
+}
+
+@media (width >= 900px) {
+  .cards-profile ul {
+    gap: 60px 24px;
+  }
+
+  .cards-profile .cards-profile-load-more {
+    width: 200px;
+    height: 54px;
+    font-size: 16px;
+  }
+}
+
+@media (width >= 1200px) {
+  .cards-profile ul {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 60px 32px;
+  }
+
+  .cards-profile .cards-profile-card-title :is(h1, h2, h3, h4, h5, h6) {
+    font-size: 24px;
+    letter-spacing: 0.0288em;
+  }
+
+  .cards-profile .cards-profile-card-role,
+  .cards-profile .cards-profile-card-role p {
+    font-size: 18px;
+    letter-spacing: 0.0216em;
+  }
+
+  .cards-profile .cards-profile-load-more {
+    width: 187px;
+    height: 56px;
+  }
+}

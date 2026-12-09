@@ -1,0 +1,24 @@
+{
+  "variantName": "cards-alternating",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Full-width horizontal cards, 4:3 image alternating left/right, grey card background",
+  "contentPattern": "consolidated-image-card x4: Medical Essentials, Connected Care, BioPharma Systems, Interventional",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://www.bd.com/en-us/about-bd",
+  "ueFields": [
+    "image",
+    "imageAlt",
+    "title",
+    "titleType",
+    "text"
+  ],
+  "sectionMetadata": [
+    {
+      "tab": "segments"
+    }
+  ],
+  "usage": "One row per card: image | title | text (description, label, bullet list). Images alternate left/right on desktop.",
+  "reuseGuidance": "Use for business segments or feature rows that need a large photo beside rich text."
+}
