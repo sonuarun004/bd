@@ -38,7 +38,8 @@ test('xwalk-delivered markup maps to named fields, section metadata and tab pane
 });
 
 test('imported .plain.html (section-metadata blocks) converts the About BD page', () => {
-  const html = readFileSync(join(root, 'content/en-us/about-bd.plain.html'), 'utf8');
+  // snapshot of content/en-us/about-bd.plain.html (content is not in the repository)
+  const html = readFileSync(join(root, 'tools/json-export/test/fixtures/about-bd.plain.html'), 'utf8');
   const json = pageToJson(page(html), { url: 'https://example.aem.live/en-us/about-bd', path: '/en-us/about-bd', ...models });
   const blocks = json.sections.flatMap((s) => s.content).filter((c) => c.type === 'block').map((b) => b.name);
   assert.deepEqual(blocks, ['hero-split', 'tabs-sections', 'cards-icon', 'accordion-timeline', 'carousel-text', 'cards-alternating', 'cards-profile', 'cards-profile']);
