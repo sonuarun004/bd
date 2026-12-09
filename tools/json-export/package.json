@@ -1,0 +1,15 @@
+{
+  "name": "bd-json-export",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exports Edge Delivery pages as channel-neutral JSON, using the site's Universal Editor block models for field names.",
+  "type": "module",
+  "main": "src/handler.js",
+  "scripts": {
+    "export": "node src/cli.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "linkedom": "^0.18.12"
+  }
+}

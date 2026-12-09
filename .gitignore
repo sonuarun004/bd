@@ -17,3 +17,8 @@ tools/importer/bd-snapshots/
 
 # licensed BD web fonts (FS Albert Pro): kept local, not published to the public repo
 fonts/fs-albert-pro-*
+
+migration-work/navigation-validation/
+
+# JSON export tool dependencies
+tools/json-export/node_modules/
