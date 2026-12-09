@@ -1,0 +1,56 @@
+name: Deploy JSON export to App Builder
+
+# Deploys tools/json-export as an Adobe App Builder (I/O Runtime) web action.
+# Needs two repository secrets from the App Builder project workspace in the
+# Adobe Developer Console: AIO_RUNTIME_NAMESPACE and AIO_RUNTIME_AUTH.
+# Without them the job tests the export and skips the deploy.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/json-export/**'
+      - '.github/workflows/deploy-json-export.yaml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-json-export
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: tools/json-export
+    env:
+      AIO_RUNTIME_NAMESPACE: ${{ secrets.AIO_RUNTIME_NAMESPACE }}
+      AIO_RUNTIME_AUTH: ${{ secrets.AIO_RUNTIME_AUTH }}
+      AIO_CLI_DISABLE_TELEMETRY: 'true'
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm test
+      - name: Check App Builder credentials
+        id: creds
+        run: |
+          if [ -n "$AIO_RUNTIME_NAMESPACE" ] && [ -n "$AIO_RUNTIME_AUTH" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::App Builder secrets AIO_RUNTIME_NAMESPACE / AIO_RUNTIME_AUTH are not set; skipping deploy."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Install App Builder CLI
+        if: steps.creds.outputs.ready == 'true'
+        run: npm install -g @adobe/aio-cli@10
+      - name: Deploy
+        if: steps.creds.outputs.ready == 'true'
+        run: aio app deploy --no-publish --no-web-assets --force-deploy
+      - name: Smoke test
+        if: steps.creds.outputs.ready == 'true'
+        run: |
+          URL="https://${AIO_RUNTIME_NAMESPACE}.adobeioruntime.net/api/v1/web/bd-json-export/page/en-us/about-bd.json"
+          echo "Endpoint: $URL"
+          curl -fsS "$URL" | node -e "let d='';process.stdin.on('data',c=>d+=c).on('end',()=>{const j=JSON.parse(d);if(j.schema!=='eds-page/1')process.exit(1);console.log('OK',j.path,j.sections.length,'sections')})"

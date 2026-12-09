@@ -66,7 +66,34 @@ PORT=8787 node src/server.js
 curl http://localhost:8787/en-us/about-bd.json
 ```
 
-## Deploy
+## Deploy to Adobe App Builder
+
+This folder is also an App Builder project (`app.config.yaml`): one public web action,
+`bd-json-export/page` (`actions/page/index.js`), wrapping the same converter.
+
+```
+GET https://<namespace>.adobeioruntime.net/api/v1/web/bd-json-export/page/en-us/about-bd.json
+GET https://<namespace>.adobeioruntime.net/api/v1/web/bd-json-export/page?path=/en-us/about-bd
+```
+
+Deployment runs from GitHub (`.github/workflows/deploy-json-export.yaml`) on every push to
+`main` that changes this folder, or manually (Actions > Deploy JSON export > Run workflow):
+
+1. In the [Adobe Developer Console](https://developer.adobe.com/console), create a project from
+   the **App Builder** template (or add App Builder to an existing project). Open the
+   **Production** workspace.
+2. In that workspace, find the **Adobe I/O Runtime** namespace and auth key (Download all >
+   the JSON contains `runtime.namespaces[0].name` and `.auth`).
+3. In GitHub, Settings > Secrets and variables > Actions, add the repository secrets
+   `AIO_RUNTIME_NAMESPACE` and `AIO_RUNTIME_AUTH`. Never paste them into chats or commits.
+4. Run the workflow. It tests the export, deploys with `aio app deploy --no-publish`, and
+   smoke-tests the About BD endpoint. Without the secrets it tests and skips the deploy.
+
+Locally, with the same two values in `.env`: `aio app deploy --no-publish --no-web-assets`.
+The action reads published pages from `ORIGIN` (in `app.config.yaml`); change it to point at
+another Edge Delivery site.
+
+## Deploy elsewhere
 
 `src/handler.js` exports a standard `fetch(request, env)` handler:
 

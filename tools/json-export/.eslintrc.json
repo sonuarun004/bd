@@ -1,6 +1,7 @@
 {
   "env": { "node": true },
   "rules": {
-    "import/no-unresolved": ["error", { "ignore": ["^linkedom$"] }]
+    "import/no-unresolved": ["error", { "ignore": ["^linkedom$"] }],
+    "no-underscore-dangle": ["error", { "allow": ["__ow_path", "__ow_headers", "__ow_method", "__OW_ACTION_NAME"] }]
   }
 }
