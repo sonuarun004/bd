@@ -22,3 +22,7 @@ migration-work/navigation-validation/
 
 # JSON export tool dependencies
 tools/json-export/node_modules/
+# App Builder build output and local credentials
+tools/json-export/dist/
+tools/json-export/.aio
+tools/json-export/.env

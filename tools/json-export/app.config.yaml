@@ -1,0 +1,22 @@
+# Adobe App Builder project for the JSON export (actions only, no web UI).
+# Deploy: aio app deploy --no-publish   (needs AIO_RUNTIME_NAMESPACE and AIO_RUNTIME_AUTH)
+application:
+  runtimeManifest:
+    packages:
+      bd-json-export:
+        license: Apache-2.0
+        actions:
+          page:
+            function: actions/page/index.js
+            web: 'yes'
+            runtime: nodejs:22
+            limits:
+              timeout: 30000
+              memorySize: 256
+            inputs:
+              # Edge Delivery site the export reads published pages from
+              ORIGIN: https://main--bd--sonuarun004.aem.live
+            annotations:
+              # public, read-only endpoint for other channels
+              require-adobe-auth: false
+              final: true
