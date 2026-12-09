@@ -3,7 +3,7 @@
  * .bd-image-card__bg-grey). Values from source computed styles at 390px and 1440px.
  */
 .cards-alternating > ul,
-.cards-alternating > .prosemirror-editor > ul {
+.cards-alternating > .prosemirror-editor ul {
   list-style: none;
   margin: 0;
   padding: 0;
