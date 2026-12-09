@@ -8,8 +8,9 @@
  */
 import { exportPage, DEFAULT_ORIGIN } from '../../src/handler.js';
 
+// I/O Runtime web actions already send `access-control-allow-origin: *`; repeating it
+// here would produce "*,*", which browsers reject.
 const HEADERS = {
-  'access-control-allow-origin': '*',
   'access-control-allow-methods': 'GET, OPTIONS',
 };
 
