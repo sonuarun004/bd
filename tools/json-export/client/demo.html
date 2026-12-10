@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Client-side parsing demo – Edge Delivery .plain.html</title>
+  <style>
+    body { margin: 0; font: 15px/1.5 system-ui, Arial, sans-serif; color: #060a3d; background: #f8f7f7; }
+    header { background: #060a3d; color: #fff; padding: 16px 24px; }
+    header h1 { margin: 0; font-size: 20px; }
+    form { display: flex; gap: 8px; padding: 16px 24px; background: #fff; border-bottom: 1px solid #d8d8d7; }
+    input { flex: 1; padding: 8px; font: inherit; }
+    button { padding: 8px 16px; font: inherit; background: #044ed7; color: #fff; border: 0; cursor: pointer; }
+    main { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 16px 24px; }
+    section { background: #fff; border: 1px solid #d8d8d7; padding: 16px; overflow: auto; max-height: 75vh; }
+    h2 { margin-top: 0; font-size: 16px; }
+    .block { border-left: 4px solid #ff6e00; padding: 4px 12px; margin: 12px 0; }
+    .block b { color: #c2410c; }
+    .card { display: inline-flex; flex-direction: column; width: 150px; margin: 6px; vertical-align: top; font-size: 13px; }
+    .card img { width: 150px; height: 90px; object-fit: cover; background: #eee; }
+    pre { font-size: 12px; white-space: pre-wrap; }
+    #status { padding: 0 24px; color: #c2410c; }
+  </style>
+</head>
+<body>
+  <header><h1>Channel demo: page parsed in the browser from Edge Delivery .plain.html</h1></header>
+  <form id="f"><input id="path" value="/en-us/about-bd" aria-label="Page path"><button>Load</button></form>
+  <p id="status"></p>
+  <main>
+    <section><h2>Channel view (rendered from the parsed JSON)</h2><div id="view"></div></section>
+    <section><h2>Parsed JSON</h2><pre id="json"></pre></section>
+  </main>
+  <script type="module">
+    import { fetchPage } from './plain-client.js';
+
+    const el = (tag, props = {}, ...kids) => {
+      const e = Object.assign(document.createElement(tag), props);
+      e.append(...kids);
+      return e;
+    };
+
+    function renderBlock(block) {
+      const box = el('div', { className: 'block' }, el('b', { textContent: `Block: ${block.name}` }), ` (${block.rows.length} rows)`);
+      block.rows.forEach((row) => {
+        const img = row.flatMap((c) => c.images || [])[0];
+        const texts = row.map((c) => c.text).filter(Boolean);
+        const card = el('span', { className: 'card' });
+        if (img) card.append(el('img', { src: img.src, alt: img.alt, loading: 'lazy' }));
+        card.append(el('span', { textContent: texts.join(' · ').slice(0, 120) }));
+        box.append(card);
+      });
+      return box;
+    }
+
+    async function load(path) {
+      const status = document.getElementById('status');
+      const view = document.getElementById('view');
+      status.textContent = 'Loading…';
+      view.replaceChildren();
+      try {
+        const page = await fetchPage(path);
+        document.getElementById('json').textContent = JSON.stringify(page, null, 2);
+        page.sections.forEach((s) => s.content.forEach((n) => {
+          if (n.type === 'block') view.append(renderBlock(n));
+          else if (n.type === 'heading') view.append(el(`h${Math.min(n.level + 1, 6)}`, { textContent: n.text }));
+          else if (n.type === 'paragraph') view.append(el('p', { textContent: n.text.slice(0, 300) }));
+        }));
+        status.textContent = `${page.sections.length} sections from ${page.url}.plain.html`;
+      } catch (e) {
+        status.textContent = `Could not load: ${e.message}`;
+      }
+    }
+
+    document.getElementById('f').addEventListener('submit', (e) => { e.preventDefault(); load(document.getElementById('path').value); });
+    load(document.getElementById('path').value);
+  </script>
+</body>
+</html>
