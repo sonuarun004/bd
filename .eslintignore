@@ -2,3 +2,5 @@ helix-importer-ui
 dompurify.min.js
 *.min.js
 tools/json-export/dist
+tools/json-export/edge/cloudflare/.wrangler
+tools/json-export/edge/cloudflare/dist

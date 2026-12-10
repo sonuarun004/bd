@@ -93,6 +93,43 @@ Locally, with the same two values in `.env`: `aio app deploy --no-publish --no-w
 The action reads published pages from `ORIGIN` (in `app.config.yaml`); change it to point at
 another Edge Delivery site.
 
+## Deploy as a CDN edge worker (Cloudflare Workers)
+
+`edge/cloudflare/worker.js` fronts the whole site on one domain:
+
+| Request | Handled by |
+|---|---|
+| `/api/page/<path>.json` | JSON export (same converter), cached at the edge for `JSON_TTL` seconds |
+| `/api/page/index.json` | Redirect from the site's redirects sheet, mapped to `/api/page/...` |
+| everything else (`/en-us/about-bd`, `/blocks/...`, `/query-index.json`, ...) | Passed through to Edge Delivery (`ORIGIN`) with `x-forwarded-host`; `x-robots-tag` removed |
+
+Page JSON lives under `/api/page/` so Edge Delivery's own JSON (`/query-index.json`,
+`/redirects.json`, spreadsheets, `/component-models.json`) keeps working.
+
+```bash
+cd edge/cloudflare
+npx wrangler dev                      # local, no account needed: http://localhost:8787
+curl http://localhost:8787/api/page/en-us/about-bd.json
+npx wrangler deploy --dry-run         # bundle check (~860 KB, ~210 KB gzip)
+```
+
+Deploy (`.github/workflows/deploy-json-export-cloudflare.yaml`, on pushes to `main` that touch
+this folder or on demand):
+
+1. Create a Cloudflare account (the free plan is enough for testing).
+2. Create an API token with the **Edit Cloudflare Workers** template; note the **Account ID**.
+3. In GitHub, add repository secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
+4. Run the workflow. It tests, bundles, deploys to `https://bd-json-export.<subdomain>.workers.dev`
+   and smoke-tests `/api/page/en-us/about-bd.json`. Without the secrets it only tests and bundles.
+5. For a production domain, add a `routes` entry in `wrangler.toml` for the Cloudflare zone, and
+   follow Adobe's bring-your-own-CDN setup for Cloudflare (push invalidation, production host in
+   the site configuration).
+
+**Akamai EdgeWorkers** (bd.com's CDN) can reuse `src/converter.js`, but EdgeWorkers have tighter
+limits than Workers (bundle size, CPU time, sub-request rules), so the bundle and the HTML parser
+would need trimming, and the route is configured in the Akamai property (`/api/page/*` to the
+EdgeWorker). This needs BD's Akamai account.
+
 ## Deploy elsewhere
 
 `src/handler.js` exports a standard `fetch(request, env)` handler:

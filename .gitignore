@@ -26,3 +26,7 @@ tools/json-export/node_modules/
 tools/json-export/dist/
 tools/json-export/.aio
 tools/json-export/.env
+# Cloudflare Wrangler local state
+tools/json-export/edge/cloudflare/.wrangler/
+tools/json-export/edge/cloudflare/node_modules/
+tools/json-export/edge/cloudflare/dist/
