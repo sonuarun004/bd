@@ -1,13 +1,43 @@
 version: 1
 
+# Query index: Edge Delivery extracts these properties from every published page
+# and serves them as /query-index.json (listings, search, sitemaps, other channels).
 indices:
   pages:
     include:
       - '/**'
     exclude:
       - '/**.json'
+      - '/nav'
+      - '/footer'
+      - '/**/nav'
+      - '/**/footer'
     target: /query-index.json
     properties:
+      title:
+        select: head > meta[property="og:title"]
+        value: attribute(el, "content")
+      description:
+        select: head > meta[name="description"]
+        value: attribute(el, "content")
+      image:
+        select: head > meta[property="og:image"]
+        value: match(attribute(el, "content"), "https:\/\/[^/]+(/[^?]+)")
+      imageAlt:
+        select: head > meta[property="og:image:alt"]
+        value: attribute(el, "content")
+      heading:
+        select: main h1
+        value: textContent(el)
+      template:
+        select: head > meta[name="template"]
+        value: attribute(el, "content")
+      keywords:
+        select: head > meta[name="keywords"]
+        value: attribute(el, "content")
+      publishedTime:
+        select: head > meta[name="published-time"]
+        value: attribute(el, "content")
       lastModified:
         select: none
         value: parseTimestamp(headers["last-modified"], "ddd, DD MMM YYYY hh:mm:ss GMT")
