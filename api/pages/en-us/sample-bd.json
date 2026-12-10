@@ -1,0 +1,40 @@
+{
+  "schema": "eds-page/1",
+  "path": "/en-us/sample-bd",
+  "url": "https://main--bd--sonuarun004.aem.live/en-us/sample-bd",
+  "locale": "en-us",
+  "metadata": {
+    "title": "sample-bd",
+    "og:title": "sample-bd",
+    "og:url": "https://main--bd--sonuarun004.aem.live/en-us/sample-bd",
+    "og:image": "https://main--bd--sonuarun004.aem.live/en-us/media_1d055818d684eed4c6096844849c9cc36ca669bcf.png?width=1200&format=pjpg&optimize=medium",
+    "og:image:secure_url": "https://main--bd--sonuarun004.aem.live/en-us/media_1d055818d684eed4c6096844849c9cc36ca669bcf.png?width=1200&format=pjpg&optimize=medium",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "sample-bd",
+    "twitter:image": "https://main--bd--sonuarun004.aem.live/en-us/media_1d055818d684eed4c6096844849c9cc36ca669bcf.png?width=1200&format=pjpg&optimize=medium",
+    "published-time": "2026-12-09T19:15:13.009Z",
+    "modified-time": "2026-12-09T19:13:48.532Z",
+    "content-page-ref": "SWNzhMmzXv2VW2R1D_gB4x9UgazgZJDvbFhmS0Gznx1sXVkCcDAP8Ak75_T-7nbeF3EW6rXSZdshqq17jOBSfQ",
+    "canonical": "https://main--bd--sonuarun004.aem.live/en-us/sample-bd",
+    "image": "https://main--bd--sonuarun004.aem.live/en-us/media_1d055818d684eed4c6096844849c9cc36ca669bcf.png"
+  },
+  "sections": [
+    {
+      "id": "section-1",
+      "content": [
+        {
+          "type": "richtext",
+          "html": "This is deo BD page",
+          "text": "This is deo BD page"
+        },
+        {
+          "type": "image",
+          "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1d055818d684eed4c6096844849c9cc36ca669bcf.png",
+          "alt": ""
+        }
+      ]
+    }
+  ],
+  "lastModified": "Thu, 10 Dec 2026 04:49:08 GMT",
+  "generatedAt": "2026-12-10T05:00:30.640Z"
+}

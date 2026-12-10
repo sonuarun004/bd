@@ -1,0 +1,992 @@
+{
+  "schema": "eds-page/1",
+  "path": "/en-us/about-bd",
+  "url": "https://main--bd--sonuarun004.aem.live/en-us/about-bd",
+  "locale": "en-us",
+  "metadata": {
+    "title": "Our Company | BD",
+    "description": "The company supports the heroes on the frontlines of healthcare by developing innovative technology, services and solutions that help advance both clinical therapy for patients and clinical process for healthcare providers.",
+    "og:title": "Our Company | BD",
+    "og:description": "The company supports the heroes on the frontlines of healthcare by developing innovative technology, services and solutions that help advance both clinical therapy for patients and clinical process for healthcare providers.",
+    "og:url": "https://main--bd--sonuarun004.aem.live/en-us/about-bd",
+    "og:image": "https://main--bd--sonuarun004.aem.live/en-us/media_1aa8d667055293cb48dac554eb66bb84b98f089b7.png?width=1200&format=pjpg&optimize=medium",
+    "og:image:secure_url": "https://main--bd--sonuarun004.aem.live/en-us/media_1aa8d667055293cb48dac554eb66bb84b98f089b7.png?width=1200&format=pjpg&optimize=medium",
+    "og:image:alt": "bd_our_company_hero_image_984x372.jpg",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Our Company | BD",
+    "twitter:description": "The company supports the heroes on the frontlines of healthcare by developing innovative technology, services and solutions that help advance both clinical therapy for patients and clinical process for healthcare providers.",
+    "twitter:image": "https://main--bd--sonuarun004.aem.live/en-us/media_1aa8d667055293cb48dac554eb66bb84b98f089b7.png?width=1200&format=pjpg&optimize=medium",
+    "published-time": "2026-12-09T17:49:39.142Z",
+    "content-page-ref": "SWNzhMmzXv2VW2R1D_gB4x9UgazgZJDvbFhmS0Gznx1zRdK0R1yV07xxB0XZvtDG1MTx1Kor7L9Z_r_OXJWRXA",
+    "canonical": "https://main--bd--sonuarun004.aem.live/en-us/about-bd",
+    "image": "https://main--bd--sonuarun004.aem.live/en-us/media_1aa8d667055293cb48dac554eb66bb84b98f089b7.png"
+  },
+  "sections": [
+    {
+      "id": "section-1",
+      "content": [
+        {
+          "type": "block",
+          "name": "hero-split",
+          "model": "hero-split",
+          "fields": {
+            "image": {
+              "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1aa8d667055293cb48dac554eb66bb84b98f089b7.png",
+              "alt": "bd_our_company_hero_image_984x372.jpg"
+            },
+            "title": "Advancing the world of health™",
+            "titleType": "h1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "content": [
+        {
+          "type": "block",
+          "name": "tabs-sections",
+          "items": [
+            {
+              "model": "tabs-sections-item",
+              "fields": {
+                "label": "About BD",
+                "panelId": "aboutbd"
+              },
+              "sections": [
+                "section-3",
+                "section-4",
+                "section-5",
+                "section-6",
+                "section-7"
+              ]
+            },
+            {
+              "model": "tabs-sections-item",
+              "fields": {
+                "label": "Segments",
+                "panelId": "segments"
+              },
+              "sections": [
+                "section-8"
+              ]
+            },
+            {
+              "model": "tabs-sections-item",
+              "fields": {
+                "label": "Leadership",
+                "panelId": "leadership"
+              },
+              "sections": [
+                "section-9"
+              ]
+            },
+            {
+              "model": "tabs-sections-item",
+              "fields": {
+                "label": "Board of Directors",
+                "panelId": "boardofdirectors"
+              },
+              "sections": [
+                "section-10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "style": [
+        "split"
+      ],
+      "tab": "aboutbd",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Our Company",
+          "id": "our-company"
+        },
+        {
+          "type": "richtext",
+          "html": "BD is one of the world’s largest pure-play medical technology companies with a Purpose of <em>advancing the world of health™</em> by driving innovation across medical essentials, connected care, biopharma systems and interventional. The company supports those on the frontlines of healthcare by developing transformative technologies, services and solutions that optimize clinical operations and improve care for patients. Operating across the globe, with more than 60,000 employees, BD delivers billions of products annually that have a positive impact on global healthcare. By working in close collaboration with customers, BD can help enhance outcomes, lower costs, increase clinical efficiency, improve safety and expand access to healthcare.",
+          "text": "BD is one of the world’s largest pure-play medical technology companies with a Purpose of advancing the world of health™ by driving innovation across medical essentials, connected care, biopharma systems and interventional. The company supports those on the frontlines of healthcare by developing transformative technologies, services and solutions that optimize clinical operations and improve care for patients. Operating across the globe, with more than 60,000 employees, BD delivers billions of products annually that have a positive impact on global healthcare. By working in close collaboration with customers, BD can help enhance outcomes, lower costs, increase clinical efficiency, improve safety and expand access to healthcare."
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "style": [
+        "light-grey",
+        "split"
+      ],
+      "tab": "aboutbd",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Ethics and Compliance",
+          "id": "ethics-and-compliance"
+        },
+        {
+          "type": "richtext",
+          "html": "At BD, we are committed to a strong ethics and compliance culture. We do not tolerate actions or behaviors that are inconsistent with our values or violate the BD Code of Conduct or applicable laws and regulations. All BD associates are responsible for reinforcing our ethics and compliance culture and sustaining our reputation as a company dedicated to quality and integrity. We encourage and expect everyone at BD to speak up by asking questions, raising concerns, seeking guidance, and reporting actual or suspected violations of laws, our Code of Conduct, our policies, or our high ethical standards. This requirement extends to all associates, vendors, and other third parties working on our behalf.",
+          "text": "At BD, we are committed to a strong ethics and compliance culture. We do not tolerate actions or behaviors that are inconsistent with our values or violate the BD Code of Conduct or applicable laws and regulations. All BD associates are responsible for reinforcing our ethics and compliance culture and sustaining our reputation as a company dedicated to quality and integrity. We encourage and expect everyone at BD to speak up by asking questions, raising concerns, seeking guidance, and reporting actual or suspected violations of laws, our Code of Conduct, our policies, or our high ethical standards. This requirement extends to all associates, vendors, and other third parties working on our behalf."
+        },
+        {
+          "type": "link",
+          "text": "Learn More",
+          "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/ethics-compliance"
+        }
+      ]
+    },
+    {
+      "id": "section-5",
+      "tab": "aboutbd",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Our Values",
+          "id": "our-values"
+        },
+        {
+          "type": "block",
+          "name": "cards-icon",
+          "items": [
+            {
+              "model": "cards-icon-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_150053a579a0ecb43e98a757dbf926568748bf776.png",
+                  "alt": "value item icon"
+                },
+                "text": {
+                  "html": "We do what is right",
+                  "text": "We do what is right"
+                }
+              }
+            },
+            {
+              "model": "cards-icon-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1b28fae521722c6857d22710b1224884fd90c84d0.png",
+                  "alt": "value item icon"
+                },
+                "text": {
+                  "html": "We are accountable for outcomes",
+                  "text": "We are accountable for outcomes"
+                }
+              }
+            },
+            {
+              "model": "cards-icon-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1e24ca5d176ab03ee6e8d2ff1c275a180955ec9d6.png",
+                  "alt": "value item icon"
+                },
+                "text": {
+                  "html": "We help each other be great",
+                  "text": "We help each other be great"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-6",
+      "style": [
+        "light-grey",
+        "split"
+      ],
+      "tab": "aboutbd",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "BD: A history of innovation",
+          "id": "bd-a-history-of-innovation"
+        },
+        {
+          "type": "block",
+          "name": "accordion-timeline",
+          "items": [
+            {
+              "model": "accordion-timeline-item",
+              "fields": {
+                "title": "2020s",
+                "text": {
+                  "html": "<p><strong>2022</strong> BD becomes the first company to combine flow cytometry with fluorescence imaging and image-based decisioning to sort individual cells based on visual details of the cell at exceptionally high speed (15,000 cells per second).</p>\n              <p><strong>2022</strong> BD celebrates their 125th anniversary by ringing the closing bell at the New York Stock Exchange.</p>\n              <p><strong>2021</strong> BD launched the first atherectomy and thrombectomy device in the U.S. indicated to treat in-stent restenosis.</p>\n              <p><strong>2021</strong> BD launched the first at-home system in the U.S. indicated for malignant and non-malignant ascites drainage.</p>\n              <p><strong>2021</strong> BD launched the first ready-to-use aqueous povidone-iodine (PVP-I) surgical irrigation solution.</p>\n              <p><strong>2021</strong> BD launched the first assay for HPV screening from at-home, self-collected vaginal samples.</p>\n              <p><strong>2021</strong> BD launched the first smartphone-interpreted rapid at-home COVID-19 test.</p>\n              <p><strong>2020</strong> BD launched the first Human Papillomavirus (HPV) test with extended genotyping to detect more types of HPV, the dominant cause of cervical cancer.</p>\n              <p><strong>2020</strong> BD launched the first sample preparation and flow cytometry system to enable clinical laboratories to fully automate the sample-to-answer process.</p>\n              <p><strong>2020</strong> BD launched the BD Veritor™ Plus System for rapid detection of COVID-19</p>",
+                  "text": "2022 BD becomes the first company to combine flow cytometry with fluorescence imaging and image-based decisioning to sort individual cells based on visual details of the cell at exceptionally high speed (15,000 cells per second). 2022 BD celebrates their 125th anniversary by ringing the closing bell at the New York Stock Exchange. 2021 BD launched the first atherectomy and thrombectomy device in the U.S. indicated to treat in-stent restenosis. 2021 BD launched the first at-home system in the U.S. indicated for malignant and non-malignant ascites drainage. 2021 BD launched the first ready-to-use aqueous povidone-iodine (PVP-I) surgical irrigation solution. 2021 BD launched the first assay for HPV screening from at-home, self-collected vaginal samples. 2021 BD launched the first smartphone-interpreted rapid at-home COVID-19 test. 2020 BD launched the first Human Papillomavirus (HPV) test with extended genotyping to detect more types of HPV, the dominant cause of cervical cancer. 2020 BD launched the first sample preparation and flow cytometry system to enable clinical laboratories to fully automate the sample-to-answer process. 2020 BD launched the BD Veritor™ Plus System for rapid detection of COVID-19"
+                },
+                "media": [
+                  {
+                    "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1d687083760bb1aac968afbda0db7dbf5cdd0589f.png",
+                    "alt": "NEW YORK STOCK EXCHANGE CLOSING BELL Thursday, September 8th, 2022 Becton, Dickinson and Company (NYSE: BDX)) Rings The Closing Bell® The New York Stock Exchange welcomes executives and guests of Becton, Dickinson and Company (NYSE: BDX) in celebration of the company’s 125th anniversary of founding. To honor the occasion, Tom Polen, Chairman, CEO and President, joined by Lynn Martin, NYSE President rings The Closing Bell®. Photo Credit: NYSE The enclosed content is the property of NYSE Group, Inc. or its affiliates and is protected by U.S. and international copyright and trademark laws. © 2022 NYSE Group, Inc. All rights reserved."
+                  },
+                  {
+                    "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1ccb42550e491c85575582cfff761d729f6b554dc.png",
+                    "alt": "Box-Image_406.png"
+                  }
+                ]
+              }
+            },
+            {
+              "model": "accordion-timeline-item",
+              "fields": {
+                "title": "2010s",
+                "text": {
+                  "html": "<p><strong>2019</strong> BD launched the first CHG antiseptic skin preparation product with sterile solution in the U.S.</p>\n              <p><strong>2019</strong> BD launched the first venous stent to treat iliofemoral venous occlusive disease.</p>\n              <p><strong>2017</strong> The first clinical lab application of artificial intelligence and robotics to automatically report and release negative urine cultures is utilized.</p>\n              <p><strong>2017</strong> BD acquired C. R. Bard, a medical device company founded in 1907 in Covington, Georgia.</p>\n              <p><strong>2015</strong> BD became the first to integrate IV pumps with electronic health records.</p>\n              <p><strong>2015</strong> BD acquired CareFusion, a San Diego, California-based medical technology company specializing in two areas: reducing medication errors and prevention of health care-associated infections.</p>\n              <p><strong>2014</strong> BD AutoShield Duo™ Safety Pen Needle with Duel Automatic Protective Shields is launched at retail.</p>\n              <p><strong>2014</strong> BD launched the first FDA-approved drug coated balloon for peripheral artery disease.</p>\n              <p><strong>2010</strong> BD Ultra-Fine™ Nano™ Pen Needle is launched.</p>",
+                  "text": "2019 BD launched the first CHG antiseptic skin preparation product with sterile solution in the U.S. 2019 BD launched the first venous stent to treat iliofemoral venous occlusive disease. 2017 The first clinical lab application of artificial intelligence and robotics to automatically report and release negative urine cultures is utilized. 2017 BD acquired C. R. Bard, a medical device company founded in 1907 in Covington, Georgia. 2015 BD became the first to integrate IV pumps with electronic health records. 2015 BD acquired CareFusion, a San Diego, California-based medical technology company specializing in two areas: reducing medication errors and prevention of health care-associated infections. 2014 BD AutoShield Duo™ Safety Pen Needle with Duel Automatic Protective Shields is launched at retail. 2014 BD launched the first FDA-approved drug coated balloon for peripheral artery disease. 2010 BD Ultra-Fine™ Nano™ Pen Needle is launched."
+                },
+                "media": [
+                  {
+                    "src": "https://main--bd--sonuarun004.aem.live/en-us/media_12755fd999a6ba727ac85bb9065cddbc58e1e6fac.png",
+                    "alt": "bd-nano-ultra-fine-pen-needles-320122_rc0_201191783.png"
+                  }
+                ]
+              }
+            },
+            {
+              "model": "accordion-timeline-item",
+              "fields": {
+                "title": "2000s",
+                "text": {
+                  "html": "<p><strong>2009</strong> BD Vacutainer<sup><sup>®</sup></sup> RST™ Tube is approved by the FDA.</p>\n              <p><strong>2007</strong> BD participates in PEPFAR, the U.S. government's global effort to combat HIV and the largest global health program devoted to a single disease.</p>\n              <p><strong>2007</strong> BD AutoShield™ needle is launched.</p>\n              <p><strong>2004</strong> BD introduced the first power-injectable PICC (Peripherally Inserted Central Catheter).</p>\n              <p><strong>2003</strong> BD launched the BD FACSAria™ Cell Sorter.</p>\n              <p><strong>2002</strong> BD opened new distribution center in Redlands, California.</p>\n              <p><strong>2000</strong> BD launched the BD Nexiva™ Closed IV Catheter System.</p>",
+                  "text": "2009 BD Vacutainer® RST™ Tube is approved by the FDA. 2007 BD participates in PEPFAR, the U.S. government's global effort to combat HIV and the largest global health program devoted to a single disease. 2007 BD AutoShield™ needle is launched. 2004 BD introduced the first power-injectable PICC (Peripherally Inserted Central Catheter). 2003 BD launched the BD FACSAria™ Cell Sorter. 2002 BD opened new distribution center in Redlands, California. 2000 BD launched the BD Nexiva™ Closed IV Catheter System."
+                },
+                "media": [
+                  {
+                    "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1cb5234d01f55f1ab0a87725dd4a6ee88e5d736c7.jpg",
+                    "alt": "58329515.png"
+                  }
+                ]
+              }
+            },
+            {
+              "model": "accordion-timeline-item",
+              "fields": {
+                "title": "1990s",
+                "text": {
+                  "html": "<p><strong>1999</strong> BD announced a 5-year partnership with UNICEF and the U.S. Fund for UNICEF to help eliminate maternal and neonatal tetanus worldwide.</p>\n              <p><strong>1999</strong> The world’s shortest, thinnest insulin pen needle is introduced.</p>\n              <p><strong>1997</strong> BD celebrated their 100th anniversary with a refresh to their brand identity.</p>\n              <p><strong>1995</strong> A joint venture was established in China to produce medical products for China.</p>\n              <p><strong>1995</strong> BD formed a subsidiary in India to manufacture insulin syringes and to market other medical and diagnostic products to the region.</p>\n              <p><strong>1993</strong> BD launched the first simplified CD4 instrument for HIV.</p>\n              <p><strong>1992</strong> BD introduced the BD Vacutainer<sup><sup>®</sup></sup> Safety-Lok™ Blood Collection Set.</p>\n              <p><strong>1991</strong> BD opens a central distribution center in Temsee, Belgium to ship medical products across Europe, the middle east, and Africa.</p>\n              <p><strong>1990</strong> Sales surpass $2,000,000,000 for the first time.</p>",
+                  "text": "1999 BD announced a 5-year partnership with UNICEF and the U.S. Fund for UNICEF to help eliminate maternal and neonatal tetanus worldwide. 1999 The world’s shortest, thinnest insulin pen needle is introduced. 1997 BD celebrated their 100th anniversary with a refresh to their brand identity. 1995 A joint venture was established in China to produce medical products for China. 1995 BD formed a subsidiary in India to manufacture insulin syringes and to market other medical and diagnostic products to the region. 1993 BD launched the first simplified CD4 instrument for HIV. 1992 BD introduced the BD Vacutainer® Safety-Lok™ Blood Collection Set. 1991 BD opens a central distribution center in Temsee, Belgium to ship medical products across Europe, the middle east, and Africa. 1990 Sales surpass $2,000,000,000 for the first time."
+                },
+                "media": [
+                  {
+                    "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1c79b53a529d9de71d3b09ed09203b2760aff7ab4.png",
+                    "alt": "4340333-left.png"
+                  },
+                  {
+                    "src": "https://main--bd--sonuarun004.aem.live/en-us/media_150eaf77645e3dd24c8c5d019842da9aeb1c7e1e7.png",
+                    "alt": "Vacutainer.png"
+                  }
+                ]
+              }
+            },
+            {
+              "model": "accordion-timeline-item",
+              "fields": {
+                "title": "1980s",
+                "text": {
+                  "html": "<p><strong>1989</strong> BD launched the Pyxis MedStation™ 1000 System: the world’s first automated medication dispensing cabinet.</p>\n              <p><strong>1988</strong> BD launched the first safety engineered syringe.</p>\n              <p><strong>1987</strong> BD opened a new manufacturing facility in Singapore.</p>\n              <p><strong>1987</strong> BD built a plant to manufacture diagnostic products in Fukushima, Japan.</p>\n              <p><strong>1986</strong> BD HQ is moved from Rutherford, NJ to Franklin Lakes, NJ.</p>\n              <p><strong>1986</strong> BD builds a leadership position in peripheral vascular access devices.</p>\n              <p><strong>1985</strong> BD became the first to harness the highly specific bind properties of monoclonal antibodies.</p>\n              <p><strong>1981</strong> BD launched the Bactec™ 460TB instrument – the first automated system for TB testing.</p>\n              <p><strong>1981</strong> A new plant is built in Plymouth, England to manufacture BD Vacutainer<sup><sup>®</sup></sup> system products and serve a growing European market.</p>\n              <p><strong>1981</strong> BD sales surpassed $1,000,000,000 for the first time.</p>\n              <p><strong>1980</strong> BD launched the first automated system for mycobacteria testing.</p>",
+                  "text": "1989 BD launched the Pyxis MedStation™ 1000 System: the world’s first automated medication dispensing cabinet. 1988 BD launched the first safety engineered syringe. 1987 BD opened a new manufacturing facility in Singapore. 1987 BD built a plant to manufacture diagnostic products in Fukushima, Japan. 1986 BD HQ is moved from Rutherford, NJ to Franklin Lakes, NJ. 1986 BD builds a leadership position in peripheral vascular access devices. 1985 BD became the first to harness the highly specific bind properties of monoclonal antibodies. 1981 BD launched the Bactec™ 460TB instrument – the first automated system for TB testing. 1981 A new plant is built in Plymouth, England to manufacture BD Vacutainer® system products and serve a growing European market. 1981 BD sales surpassed $1,000,000,000 for the first time. 1980 BD launched the first automated system for mycobacteria testing."
+                },
+                "media": [
+                  {
+                    "src": "https://main--bd--sonuarun004.aem.live/en-us/media_154a39e969f06cdd3d4672d691939b89913abba6e.png",
+                    "alt": "Hypak.png"
+                  },
+                  {
+                    "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1f1258606609575c398f4b20cdce4df4ceb72cf7e.png",
+                    "alt": "Singapore.png"
+                  },
+                  {
+                    "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1286b7512e03e3819027d1a251a692e00438c6d65.png",
+                    "alt": "FLKS.png"
+                  }
+                ]
+              }
+            },
+            {
+              "model": "accordion-timeline-item",
+              "fields": {
+                "title": "1970s",
+                "text": {
+                  "html": "<p><strong>1975</strong> BD opened its European HQ in Meylan, France.</p>\n              <p><strong>1973</strong> BD opened a new research center in Research Triangle Park, North Carolina.</p>\n              <p><strong>1972</strong> BD launched the first florescence-activated cell sorter.</p>\n              <p><strong>1971</strong> BD launched the Baby Bird<sup><sup>®</sup></sup> ventilator, the first infant ventilator.</p>\n              <p><strong>1971</strong> BD launched the first automated blood culture system.</p>",
+                  "text": "1975 BD opened its European HQ in Meylan, France. 1973 BD opened a new research center in Research Triangle Park, North Carolina. 1972 BD launched the first florescence-activated cell sorter. 1971 BD launched the Baby Bird® ventilator, the first infant ventilator. 1971 BD launched the first automated blood culture system."
+                },
+                "media": [
+                  {
+                    "src": "https://main--bd--sonuarun004.aem.live/en-us/media_131bacb7ccf2da48016de4639a9c5b6aa4a5c9f48.png",
+                    "alt": "5c1aa56288487.image.png"
+                  }
+                ]
+              }
+            },
+            {
+              "model": "accordion-timeline-item",
+              "fields": {
+                "title": "1960s",
+                "text": {
+                  "html": "<p><strong>1968</strong> BD introduced the first automated blood culture system for TB.</p>\n              <p><strong>1963</strong> BD invited to join the New York Stock Exchange.</p>\n              <p><strong>1962</strong> BD launched the first mass production of syringes and needles.</p>\n              <p><strong>1962</strong> BD became a public company.</p>\n              <p><strong>1961</strong> BD introduced the Plastipak™ Syringe.</p>",
+                  "text": "1968 BD introduced the first automated blood culture system for TB. 1963 BD invited to join the New York Stock Exchange. 1962 BD launched the first mass production of syringes and needles. 1962 BD became a public company. 1961 BD introduced the Plastipak™ Syringe."
+                },
+                "media": [
+                  {
+                    "src": "https://main--bd--sonuarun004.aem.live/en-us/media_18ab94979646b53bfe2220cacf1cabcfcde73268a.png",
+                    "alt": "stock_certificate.png"
+                  },
+                  {
+                    "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1d2017d3f3771de80b4cc6d7d2114468d4ceb4147.png",
+                    "alt": "Plastipak1.png"
+                  }
+                ]
+              }
+            },
+            {
+              "model": "accordion-timeline-item",
+              "fields": {
+                "title": "1950s",
+                "text": {
+                  "html": "<p><strong>1956</strong> BD enters the Brazilian syringe market and quickly becomes the largest provider in the country with two modern plants and HQ in Sao Paulo.</p>\n              <p><strong>1955</strong> BD enters the microbiology field leading to two fundamental innovations: The conversion of sterilized disposables and the emergence of diagnostic medicine.</p>\n              <p><strong>1955</strong> BD begins using AMI of France to manufacture steel tubes for hypodermic needles. Three years later, BD would acquire AMI and establish BD France S.A.</p>\n              <p><strong>1954</strong> Production of the first disposable syringes to be used in the Salk Polio vaccine trial takes place.</p>\n              <p><strong>1952</strong> BD launched the first sterile disposable medical device.</p>\n              <p><strong>1952</strong> BD acquired MAPAD, S.A. de C.V. based in Mexico City, to produce syringes, needles and clinical thermometers for the Mexican market.</p>\n              <p><strong>1951</strong> The formation of BD Canada, Ltd. marks the beginning of BD international expansion.</p>",
+                  "text": "1956 BD enters the Brazilian syringe market and quickly becomes the largest provider in the country with two modern plants and HQ in Sao Paulo. 1955 BD enters the microbiology field leading to two fundamental innovations: The conversion of sterilized disposables and the emergence of diagnostic medicine. 1955 BD begins using AMI of France to manufacture steel tubes for hypodermic needles. Three years later, BD would acquire AMI and establish BD France S.A. 1954 Production of the first disposable syringes to be used in the Salk Polio vaccine trial takes place. 1952 BD launched the first sterile disposable medical device. 1952 BD acquired MAPAD, S.A. de C.V. based in Mexico City, to produce syringes, needles and clinical thermometers for the Mexican market. 1951 The formation of BD Canada, Ltd. marks the beginning of BD international expansion."
+                },
+                "media": [
+                  {
+                    "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1ada23107c8155e09eca00a406b24be21b06281aa.png",
+                    "alt": "1951_Canada.png"
+                  }
+                ]
+              }
+            },
+            {
+              "model": "accordion-timeline-item",
+              "fields": {
+                "title": "1940s",
+                "text": {
+                  "html": "<p><strong>1949</strong> Wesley J. “Jack” Howe joins BD and becomes integral to developing sterility control procedures and refining the process for manufacturing disposable syringes and needles.</p>\n              <p><strong>1949</strong> BD opens its first manufacturing site outside of New Jersey in Columbus, Nebraska.</p>\n              <p><strong>1949</strong> BD launched the first Vacutainer<sup><sup>®</sup></sup> blood collection tube.</p>\n              <p><strong>1948</strong> BD founders turn over the company to their sons.</p>\n              <p><strong>1947</strong> BD hired Joseph Kleiner, who brings his multi-fit syringe and his idea for the evacuated tube. (Patented in 1949)</p>\n              <p><strong>1942</strong> BD launched the first penicillin injection kit.</p>\n              <p><strong>1940</strong> BD launched the first sterilization technology for devices.</p>",
+                  "text": "1949 Wesley J. “Jack” Howe joins BD and becomes integral to developing sterility control procedures and refining the process for manufacturing disposable syringes and needles. 1949 BD opens its first manufacturing site outside of New Jersey in Columbus, Nebraska. 1949 BD launched the first Vacutainer® blood collection tube. 1948 BD founders turn over the company to their sons. 1947 BD hired Joseph Kleiner, who brings his multi-fit syringe and his idea for the evacuated tube. (Patented in 1949) 1942 BD launched the first penicillin injection kit. 1940 BD launched the first sterilization technology for devices."
+                },
+                "media": [
+                  {
+                    "src": "https://main--bd--sonuarun004.aem.live/en-us/media_13014e5160e6d26adfd8a45e7d39d8ee586802672.png",
+                    "alt": "1949_Nebraska.png"
+                  }
+                ]
+              }
+            },
+            {
+              "model": "accordion-timeline-item",
+              "fields": {
+                "title": "1920s",
+                "text": {
+                  "html": "<p><strong>1925</strong> BD acquired the Yale™ Luer-Lok™ — the first simple, secure method for attaching and removing a needle from a syringe.</p>\n              <p><strong>1924</strong> BD launched the first insulin injection device.</p>\n              <p><strong>1921</strong> Andrew W. “Doc” Fleischer, developer of the mercurial sphygmomanometer, merged his company with BD. Doc Fleischer would go on to develop the modern stethoscope.</p>",
+                  "text": "1925 BD acquired the Yale™ Luer-Lok™ — the first simple, secure method for attaching and removing a needle from a syringe. 1924 BD launched the first insulin injection device. 1921 Andrew W. “Doc” Fleischer, developer of the mercurial sphygmomanometer, merged his company with BD. Doc Fleischer would go on to develop the modern stethoscope."
+                },
+                "media": [
+                  {
+                    "src": "https://main--bd--sonuarun004.aem.live/en-us/media_19802319cb72ac0266eecec566d15baab2612496d.png",
+                    "alt": "Syringe_1920s.png"
+                  }
+                ]
+              }
+            },
+            {
+              "model": "accordion-timeline-item",
+              "fields": {
+                "title": "1897-1920",
+                "text": {
+                  "html": "<p><strong>1913</strong> BD merged with Oscar O.R. Schwidetzky’s surgical import company, bringing his Asepto™ bulb syringe along with helping to develop the American-made ACE<sup><sup>®</sup></sup> bandage.</p>\n              <p><strong>1906</strong> BD opened the first syringe and needle factory in the United States.</p>\n              <p><strong>1898</strong> BD acquired its first patent for an all-glass syringe.</p>\n              <p><strong>1897</strong> BD is founded.</p>",
+                  "text": "1913 BD merged with Oscar O.R. Schwidetzky’s surgical import company, bringing his Asepto™ bulb syringe along with helping to develop the American-made ACE® bandage. 1906 BD opened the first syringe and needle factory in the United States. 1898 BD acquired its first patent for an all-glass syringe. 1897 BD is founded."
+                },
+                "media": [
+                  {
+                    "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1fe5b1863a44747029dc8f9ecb96dd07457cfb9ab.png",
+                    "alt": "1907_Rutherford.png"
+                  },
+                  {
+                    "src": "https://main--bd--sonuarun004.aem.live/en-us/media_19d272379fc40d8c586b8bbc1304507975e21e906.png",
+                    "alt": "Founders.png"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-7",
+      "tab": "aboutbd",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Honors and Recognition",
+          "id": "honors-and-recognition"
+        },
+        {
+          "type": "block",
+          "name": "carousel-text",
+          "items": [
+            {
+              "model": "carousel-text-item",
+              "fields": {
+                "label": "Environment, Social and Governance",
+                "title": "2021 Disability Equality Index"
+              }
+            },
+            {
+              "model": "carousel-text-item",
+              "fields": {
+                "label": "Environment, Social and Governance",
+                "title": "2021 Best Place to Work for LGBTQ Equality"
+              }
+            },
+            {
+              "model": "carousel-text-item",
+              "fields": {
+                "label": "Environment, social and governance",
+                "title": "2021 Bloomberg Gender Equality Index"
+              }
+            },
+            {
+              "model": "carousel-text-item",
+              "fields": {
+                "label": "Environment, Social and Governance",
+                "title": "Fortune Change the World 2020"
+              }
+            },
+            {
+              "model": "carousel-text-item",
+              "fields": {
+                "label": "Technology and Innovation",
+                "title": "2021 Clarivate Top 100 Global Innovator"
+              }
+            },
+            {
+              "model": "carousel-text-item",
+              "fields": {
+                "label": "Environment, Social and Governance",
+                "title": "2021 DiversityInc Noteworthy Company"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-8",
+      "tab": "segments",
+      "content": [
+        {
+          "type": "block",
+          "name": "cards-alternating",
+          "items": [
+            {
+              "model": "cards-alternating-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1c9f2f59300a9f4d8eb8dc16f0b032265768fa8f2.png",
+                  "alt": "Female doctor in scrubs, mask, eye protection up close typing into a medical device while three other doctors work on a patient in the background that is blurred."
+                },
+                "title": "Medical Essentials",
+                "titleType": "h3",
+                "text": {
+                  "html": "<p>Medical Essentials forms the foundation of health care delivery, producing billions of devices each year that ensure safe medication administration and support accurate diagnostics. With a focus on quality, reliability, and continuous innovation, the Medical Essentials segment is driving better outcomes across the care continuum.</p>\n              <p><strong>BUSINESS UNITS</strong></p>\n              <ul>\n                <li>Medication Delivery Solutions</li>\n                <li>Specimen Management</li>\n              </ul>",
+                  "text": "Medical Essentials forms the foundation of health care delivery, producing billions of devices each year that ensure safe medication administration and support accurate diagnostics. With a focus on quality, reliability, and continuous innovation, the Medical Essentials segment is driving better outcomes across the care continuum. BUSINESS UNITS Medication Delivery Solutions Specimen Management"
+                }
+              }
+            },
+            {
+              "model": "cards-alternating-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1d01fad52ea43628756f06a901c3c7b9d913d9510.png",
+                  "alt": "Finger pointing at image on monitor"
+                },
+                "title": "Connected Care",
+                "titleType": "h3",
+                "text": {
+                  "html": "<p>Connected Care leverages millions of smart devices powered by automation, AI, and advanced analytics to transform patient care – driving efficiency, improving outcomes, and unlocking new growth opportunities.</p>\n              <p><strong>BUSINESS UNITS</strong></p>\n              <ul>\n                <li>Medication Management Solutions</li>\n                <li>Advanced Patient Monitoring</li>\n              </ul>",
+                  "text": "Connected Care leverages millions of smart devices powered by automation, AI, and advanced analytics to transform patient care – driving efficiency, improving outcomes, and unlocking new growth opportunities. BUSINESS UNITS Medication Management Solutions Advanced Patient Monitoring"
+                }
+              }
+            },
+            {
+              "model": "cards-alternating-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_17bd27cb30f5b694cfd6318d825a092bff1eae575.png",
+                  "alt": "People in protective gear in lab examining specimens"
+                },
+                "title": "BioPharma Systems",
+                "titleType": "h3",
+                "text": {
+                  "html": "<p>Pioneering the future of biologics, including GLP‑1 treatments, by uniting proven drug–device expertise with industrial scale and patient-centric technologies. Through continuous innovation and strategic leadership, we empower biopharma partners to launch faster, grow reliably, and deliver better outcomes.</p>\n              <p><strong>BUSINESS UNIT</strong></p>\n              <ul>\n                <li>Pharmaceutical Systems</li>\n              </ul>",
+                  "text": "Pioneering the future of biologics, including GLP‑1 treatments, by uniting proven drug–device expertise with industrial scale and patient-centric technologies. Through continuous innovation and strategic leadership, we empower biopharma partners to launch faster, grow reliably, and deliver better outcomes. BUSINESS UNIT Pharmaceutical Systems"
+                }
+              }
+            },
+            {
+              "model": "cards-alternating-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_107f625df3e70ac80f629df60112357fe37859847.png",
+                  "alt": "Doctors in scrubs, masks, and eye protection in a surgery room handing one another tools under a bright light"
+                },
+                "title": "Interventional",
+                "titleType": "h3",
+                "text": {
+                  "html": "<p>Focused on developing innovative surgical, endovascular, urological, and critical care interventions, this segment is innovating to treat chronic diseases and high-burden conditions – from urinary incontinence and peripheral vascular disease to cancer and advanced tissue reconstruction – transforming clinical practice for greater patient impact.</p>\n              <p><strong>BUSINESS UNITS</strong></p>\n              <ul>\n                <li>Urology and Critical Care</li>\n                <li>Peripheral Intervention</li>\n                <li>Surgery</li>\n              </ul>",
+                  "text": "Focused on developing innovative surgical, endovascular, urological, and critical care interventions, this segment is innovating to treat chronic diseases and high-burden conditions – from urinary incontinence and peripheral vascular disease to cancer and advanced tissue reconstruction – transforming clinical practice for greater patient impact. BUSINESS UNITS Urology and Critical Care Peripheral Intervention Surgery"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-9",
+      "style": [
+        "split"
+      ],
+      "tab": "leadership",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Executive Leadership",
+          "id": "executive-leadership"
+        },
+        {
+          "type": "block",
+          "name": "cards-profile",
+          "items": [
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1ff4ddf448f34ab71c204a26073c3b9e426c15800.png",
+                  "alt": "Tom Polen thumbnail"
+                },
+                "title": "Tom Polen",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/polen-tom"
+                },
+                "role": "Chairman, Chief Executive Officer and President"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1f12bd4b26d29354604be95d26a7daab53b03f1ac.png",
+                  "alt": "Sandeep Arora"
+                },
+                "title": "Sandeep Arora",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/sandeep-arora"
+                },
+                "role": "Executive Vice President, Global Business Solutions"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1adb0e6ee5919dc461b4d8f2ecda554f4d2641bc4.png",
+                  "alt": "Mike Feld thumbnail"
+                },
+                "title": "Michael Feld",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/michael-feld"
+                },
+                "role": "Executive Vice President, Chief Revenue Officer"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_13c61891a2fd9dffaecd4a8ea669564e986127ef8.png",
+                  "alt": "Meera Gopalakrishnan thumbnail"
+                },
+                "title": "Meera Gopalakrishnan",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/meera-gopalakrishnan"
+                },
+                "role": "Senior Vice President and Global Chief Marketing Officer"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_15a192813551aca5ed5a08ba95cbff1b10cdd128d.png",
+                  "alt": ""
+                },
+                "title": "Arthur Hu",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/arthur-hu"
+                },
+                "role": "Executive Vice President and Chief Information and Digital Officer"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1b6ef1c7344312219e55eabe9a957ae7306a922c3.png",
+                  "alt": "Vishy Kanda thumbnail"
+                },
+                "title": "Vishy Kanda",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/vishy-kanda"
+                },
+                "role": "Executive Vice President and Chief Strategy Officer"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1cdad4b4682593d0741c76688a9277da24f991675.png",
+                  "alt": "Elizabeth McCombs thumbnail"
+                },
+                "title": "Elizabeth McCombs",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/mccombs-elizabeth"
+                },
+                "role": "Executive Vice President and Chief Technology Officer"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_193a78b07ca7650535886ef5c1acf6012d05e9d6a.png",
+                  "alt": "Peter Menziuso thumbnail"
+                },
+                "title": "Peter Menziuso",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/peter-menziuso"
+                },
+                "role": "Executive Vice President and President, Interventional Segment"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1cb7175c3cfaf5fb5331cbc50fa88f6293de49e31.png",
+                  "alt": ""
+                },
+                "title": "Lanesha Minnix",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/lanesha-minnix"
+                },
+                "role": "Executive Vice President and General Counsel"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1b9e38b38d835c36f65715a38c30c44c3d84e4fb7.png",
+                  "alt": "Pavan Mocherla thumbnail"
+                },
+                "title": "Pavan Mocherla",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/pavan-mocherla"
+                },
+                "role": "Executive Vice President and President, Greater Asia"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1c6862489122e503d88074809d09b69709c5c1a82.png",
+                  "alt": "Bilal Muhsin thumbnail"
+                },
+                "title": "Bilal Muhsin",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/bilal-muhsin"
+                },
+                "role": "Executive Vice President and President, Connected Care Segment"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_133334470ccd0721db0ee318646a7c918e6b4d821.png",
+                  "alt": "Vitor Roque Thumbnail"
+                },
+                "title": "Vitor Roque",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/roque-vitor"
+                },
+                "role": "Executive Vice President and Chief Financial Officer"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_12befdf77d64271207f2d18127c19756ba833c112.png",
+                  "alt": "Ron Silverman thumbnail"
+                },
+                "title": "Ronald (Ron) Silverman, MD, FACS",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/ron-silverman"
+                },
+                "role": "Executive Vice President, Chief Medical and Regulatory Officer"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_166e17c27df64496a2b0816010058e6683decb6fe.png",
+                  "alt": "Manish Sinha thumbnail"
+                },
+                "title": "Manish Sinha",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/manish-sinha"
+                },
+                "role": "Executive Vice President and Chief People Officer"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1a2e428a46a03b74545c367eac29a467fa601620a.png",
+                  "alt": ""
+                },
+                "title": "Gary Sorsher",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/gary-sorsher"
+                },
+                "role": "Executive Vice President and Chief Quality Officer"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_18db83845109ff606e502a2e36bd11178c8d3d295.png",
+                  "alt": "Max Urbini banner"
+                },
+                "title": "Massimiliano (Max) Urbini",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/max-urbini"
+                },
+                "role": "Executive Vice President and Chief Integrated Supply Chain Officer"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "section-10",
+      "style": [
+        "split"
+      ],
+      "tab": "boardofdirectors",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Board of Directors",
+          "id": "board-of-directors"
+        },
+        {
+          "type": "block",
+          "name": "cards-profile",
+          "items": [
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_10d235cd034b9af26740b7759454d51ff52822136.png",
+                  "alt": "William M Brown thumbnail"
+                },
+                "title": "William M. Brown",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/brown-william-m"
+                },
+                "role": "Director"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_178ecefe306637d95704e4e9cef9f6adf8fc2e345.png",
+                  "alt": "Carrie Byington thumbnail"
+                },
+                "title": "Carrie L. Byington, M.D.",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/byington-carrie"
+                },
+                "role": "Director"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_189bcd377f780bdfddfc9564905928b1794e6d6c3.png",
+                  "alt": "R. Andrew Eckert"
+                },
+                "title": "R. Andrew Eckert",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/eckert-r-andrew"
+                },
+                "role": "Director"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1679119a9c9f40167deea79ef2754554c328957aa.png",
+                  "alt": "Gregory J. Hayes thumbnail"
+                },
+                "title": "Gregory J. Hayes",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/hayes-gregory-j"
+                },
+                "role": "Director"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_144ad6385106b677c8f8f91a6cbb9f1fffbaaadca.png",
+                  "alt": "Jeffrey W. Henderson thumbnail"
+                },
+                "title": "Jeffrey W. Henderson",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/henderson-jeffrey-w"
+                },
+                "role": "Director"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1279341695d601f0560584546ca1570b023011755.png",
+                  "alt": "Robert L. “Robbie” Huffines thumbnail"
+                },
+                "title": "Robert L. Huffines",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/robert-l-huffines"
+                },
+                "role": "Director"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1d22a07c7956ca9ac8951e30b3ad98b717ead33e1.png",
+                  "alt": "Christopher Jones thumbnail"
+                },
+                "title": "Christopher Jones",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/jones-christopher"
+                },
+                "role": "Director"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1ff4ddf448f34ab71c204a26073c3b9e426c15800.png",
+                  "alt": "Tom Polen thumbnail"
+                },
+                "title": "Tom Polen",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/polen-tom"
+                },
+                "role": "Chairman, Chief Executive Officer and President"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1a75dd613b5d6ba966a03cf3691cda92ea2c747b5.png",
+                  "alt": "Timothy M. Ring thumbnail"
+                },
+                "title": "Timothy M. Ring",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/ring-timothy-m"
+                },
+                "role": "Director"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_1ba9bec735bfbc7db76735e6fbd960fcffa7b1bb6.png",
+                  "alt": "Bertram L. Scott thumbnail"
+                },
+                "title": "Bertram L. Scott",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/scott-bertram-l"
+                },
+                "role": "Director"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_16c9e9bceb9fa6a840a3d0ad9d7a8f10373b6f553.png",
+                  "alt": "Joanne Waldsteicher thumbnail"
+                },
+                "title": "Joanne Waldstreicher, M.D.",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/joanne-waldstreicher"
+                },
+                "role": "Director"
+              }
+            },
+            {
+              "model": "cards-profile-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_19a8be046b82d0159f9dd3dd6805b9c17d596c391.png",
+                  "alt": "Jacqueline “Jacky” Wright thumbnail"
+                },
+                "title": "Jacqueline Wright",
+                "link": {
+                  "href": "https://main--bd--sonuarun004.aem.live/en-us/about-bd/our-company/jacqueline-wright"
+                },
+                "role": "Director"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lastModified": "Thu, 10 Dec 2026 04:49:08 GMT",
+  "generatedAt": "2026-12-10T05:00:30.634Z"
+}
