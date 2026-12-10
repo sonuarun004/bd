@@ -93,6 +93,26 @@ Locally, with the same two values in `.env`: `aio app deploy --no-publish --no-w
 The action reads published pages from `ORIGIN` (in `app.config.yaml`); change it to point at
 another Edge Delivery site.
 
+## Publish-time pre-generation (static JSON files)
+
+`src/pregenerate.js` generates JSON once per publish instead of on every request:
+
+1. Reads `/query-index.json` (all published pages; `lastModified` changes on every publish).
+2. Compares it with `api/pages/manifest.json` from the previous run.
+3. Regenerates JSON only for new or republished pages (3 at a time, retries with backoff on
+   429/5xx) and removes the JSON of unpublished pages.
+
+The workflow `.github/workflows/pregenerate-json.yaml` runs it every 10 minutes (and on demand,
+with an optional "regenerate every page") and commits `api/pages/` to `main`. AEM Code Sync
+then serves the files from Edge Delivery on the site's own domain:
+
+```
+GET https://main--bd--sonuarun004.aem.live/api/pages/en-us/about-bd.json
+GET https://main--bd--sonuarun004.aem.live/api/pages/manifest.json     (pages and versions)
+```
+
+Locally: `node src/pregenerate.js --out=/tmp/pages [--force]`.
+
 ## Deploy elsewhere
 
 `src/handler.js` exports a standard `fetch(request, env)` handler:
