@@ -1,0 +1,51 @@
+name: Pre-generate published page JSON
+
+# Approach E: generate page JSON once per publish and store it as static files.
+# Every run reads /query-index.json, regenerates JSON only for new or republished pages,
+# removes JSON of unpublished pages, and commits api/pages/ to main. AEM Code Sync then
+# serves the files from Edge Delivery, e.g. /api/pages/en-us/about-bd.json.
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Regenerate every page'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pregenerate-json
+  cancel-in-progress: false
+
+jobs:
+  pregenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Install converter
+        working-directory: tools/json-export
+        run: npm ci
+      - name: Generate JSON for new or republished pages
+        working-directory: tools/json-export
+        run: node src/pregenerate.js --out=../../api/pages ${{ inputs.force && '--force' || '' }}
+      - name: Commit changes
+        run: |
+          git add api/pages
+          if git diff --cached --quiet; then
+            echo "No page changes since the last run."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update published page JSON" -m "$(git diff --cached --name-status -- api/pages | head -50)"
+          git pull --rebase origin main
+          git push origin HEAD:main
