@@ -16,7 +16,8 @@
     "twitter:title": "Our Company | BD",
     "twitter:description": "The company supports the heroes on the frontlines of healthcare by developing innovative technology, services and solutions that help advance both clinical therapy for patients and clinical process for healthcare providers.",
     "twitter:image": "https://main--bd--sonuarun004.aem.live/en-us/media_1aa8d667055293cb48dac554eb66bb84b98f089b7.png?width=1200&format=pjpg&optimize=medium",
-    "published-time": "2026-12-09T17:49:39.142Z",
+    "published-time": "2026-12-11T12:50:51.817Z",
+    "modified-time": "2026-12-11T12:49:31.899Z",
     "content-page-ref": "SWNzhMmzXv2VW2R1D_gB4x9UgazgZJDvbFhmS0Gznx1zRdK0R1yV07xxB0XZvtDG1MTx1Kor7L9Z_r_OXJWRXA",
     "canonical": "https://main--bd--sonuarun004.aem.live/en-us/about-bd",
     "image": "https://main--bd--sonuarun004.aem.live/en-us/media_1aa8d667055293cb48dac554eb66bb84b98f089b7.png"
@@ -165,6 +166,19 @@
                 "text": {
                   "html": "We do what is right",
                   "text": "We do what is right"
+                }
+              }
+            },
+            {
+              "model": "cards-icon-item",
+              "fields": {
+                "image": {
+                  "src": "https://main--bd--sonuarun004.aem.live/en-us/media_150053a579a0ecb43e98a757dbf926568748bf776.png",
+                  "alt": "value item icon"
+                },
+                "text": {
+                  "html": "We do what is right new for demo",
+                  "text": "We do what is right new for demo"
                 }
               }
             },
@@ -985,8 +999,18 @@
           ]
         }
       ]
+    },
+    {
+      "id": "section-11",
+      "content": [
+        {
+          "type": "richtext",
+          "html": "EDS Testing",
+          "text": "EDS Testing"
+        }
+      ]
     }
   ],
-  "lastModified": "Thu, 10 Dec 2026 04:49:08 GMT",
-  "generatedAt": "2026-12-10T05:00:30.634Z"
+  "lastModified": "Fri, 11 Dec 2026 12:50:54 GMT",
+  "generatedAt": "2026-12-12T03:43:08.919Z"
 }
