@@ -10,6 +10,7 @@ import {
   loadSections,
   loadCSS,
 } from './aem.js';
+import { decorateDmImages } from './dm-images.js';
 
 /**
  * Moves all the attributes from a given elmenet to another given element.
@@ -116,6 +117,7 @@ export function decorateButtons(main) {
 // eslint-disable-next-line import/prefer-default-export
 export function decorateMain(main) {
   decorateIcons(main);
+  decorateDmImages(main);
   buildAutoBlocks(main);
   decorateSections(main);
   decorateBlocks(main);

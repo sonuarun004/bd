@@ -496,5 +496,49 @@
         "description": "Sections whose section metadata Tab equals this id are shown in this tab (e.g. aboutbd)"
       }
     ]
+  },
+  {
+    "id": "video",
+    "fields": [
+      {
+        "component": "aem-content",
+        "valueType": "string",
+        "name": "source",
+        "label": "Video (MP4, YouTube, Vimeo, Dynamic Media or Brightcove URL / bc:account:video)"
+      },
+      {
+        "component": "reference",
+        "valueType": "string",
+        "name": "poster",
+        "label": "Poster image",
+        "multi": false
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "posterAlt",
+        "label": "Poster alt text",
+        "value": ""
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "title",
+        "label": "Video title (accessible name)",
+        "value": ""
+      },
+      {
+        "component": "multiselect",
+        "name": "classes",
+        "label": "Options",
+        "valueType": "string",
+        "options": [
+          {
+            "name": "Ambient loop (MP4, muted autoplay)",
+            "value": "autoplay"
+          }
+        ]
+      }
+    ]
   }
 ]
