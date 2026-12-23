@@ -52,26 +52,6 @@
         {
           "component": "text",
           "valueType": "string",
-          "name": "image_dm",
-          "label": "Headshot – Dynamic Media URL",
-          "description": "Optional. Dynamic Media delivery URL (…/adobe/assets/urn:aaid:aem:…/as/<name>). Replaces the image above and updates without republishing the page.",
-          "value": "",
-          "validation": {
-            "regExp": "^https://[^/]+/adobe/assets/urn:aaid:aem:[^/]+/(original/)?as/[^/?#]+(\\?.*)?$",
-            "customErrorMsg": "Enter a Dynamic Media delivery URL: https://<host>/adobe/assets/urn:aaid:aem:<id>/as/<name>"
-          }
-        },
-        {
-          "component": "text",
-          "valueType": "string",
-          "name": "image_dmText",
-          "label": "Headshot – Dynamic Media alt text",
-          "description": "Alt text for the Dynamic Media image. Leave empty to reuse the image alt text above; leave both empty for a decorative image.",
-          "value": ""
-        },
-        {
-          "component": "text",
-          "valueType": "string",
           "name": "title",
           "label": "Name",
           "value": ""

@@ -1,4 +1,4 @@
-import { createPicture, isDmUrl } from '../../scripts/dm-images.js';
+import { createOptimizedPicture } from '../../scripts/aem.js';
 import { moveInstrumentation } from '../../scripts/scripts.js';
 
 /**
@@ -8,8 +8,8 @@ import { moveInstrumentation } from '../../scripts/scripts.js';
  */
 function optimizeImage(img) {
   const url = new URL(img.src, window.location.href);
-  if ((url.origin !== window.location.origin && !isDmUrl(img.src)) || /\.svg$/i.test(url.pathname)) return;
-  const picture = createPicture(img.src, img.alt, true, [
+  if (url.origin !== window.location.origin || /\.svg$/i.test(url.pathname)) return;
+  const picture = createOptimizedPicture(img.src, img.alt, true, [
     { media: '(min-width: 900px)', width: '1600' },
     { width: '900' },
   ]);
