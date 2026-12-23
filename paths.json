@@ -1,9 +1,11 @@
 {
   "mappings": [
     "/content/bectondickinson/:/",
+    "/content/dam/bectondickinson/:/assets/",
     "/content/bectondickinson/redirects:/redirects.json"
   ],
   "includes": [
-    "/content/bectondickinson/"
+    "/content/bectondickinson/",
+    "/content/dam/bectondickinson/"
   ]
 }
