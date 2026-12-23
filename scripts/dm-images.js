@@ -1,7 +1,8 @@
 /*
  * Dynamic Media with OpenAPI images (delivery by reference, aem.live "Approach B").
  *
- * Authors store a Dynamic Media delivery URL as a link, e.g.
+ * Authors store a Dynamic Media delivery URL as a link (the "… Dynamic Media URL" fields of the
+ * block models, or a link in rich text), e.g.
  *   <a href="https://delivery-p9652-e115365.adobeaemcloud.com/adobe/assets/
  *            urn:aaid:aem:…/as/hero.avif">Alt text</a>
  * decorateDmImages() turns such links into responsive <picture> elements before blocks are
@@ -91,24 +92,54 @@ export function createPicture(src, alt = '', eager = false, breakpoints = DEFAUL
 }
 
 /**
+ * The DAM image a Dynamic Media field overrides: the picture (or paragraph holding only a
+ * picture) right before it in the same cell. The block models place each "… Dynamic Media URL"
+ * field directly after its image field, in the same cell (element grouping).
+ * @param {Element} el the Dynamic Media link, or the paragraph holding it
+ * @returns {Element|null} element to replace
+ */
+function overriddenImage(el) {
+  const prev = el.previousElementSibling;
+  if (!prev || prev.hasAttribute('data-dm')) return null;
+  if (prev.tagName === 'PICTURE') return prev;
+  const onlyPicture = prev.tagName === 'P' && prev.children.length === 1
+    && prev.firstElementChild.tagName === 'PICTURE' && !prev.textContent.trim();
+  return onlyPicture ? prev : null;
+}
+
+/** Keeps Universal Editor instrumentation when an element is replaced. */
+function copyInstrumentation(from, to) {
+  [...from.attributes]
+    .filter(({ name }) => name.startsWith('data-aue-') || name.startsWith('data-richtext-'))
+    .forEach(({ name, value }) => to.setAttribute(name, value));
+}
+
+/**
  * Converts links to Dynamic Media images into pictures. The link text (or title) is the alt
- * text; a link whose text is the URL itself gives a decorative image (alt="").
+ * text; a link whose text is the URL itself reuses the alt text of the DAM image it replaces,
+ * or gives a decorative image (alt="").
+ * A Dynamic Media link right after a DAM image in the same cell replaces that image.
  * Images in the first section load eagerly (LCP), all others lazily.
+ * The source row of a video block is left alone (it is the video, not an image).
  * @param {Element} main main element
  */
 export function decorateDmImages(main) {
   main.querySelectorAll('a[href]').forEach((a) => {
-    if (!isDmUrl(a.href) || a.closest('.video')) return;
+    if (!isDmUrl(a.href) || a.closest('.video > div:first-child')) return;
     const label = a.textContent.trim();
     const isUrlText = label === a.href || label === a.getAttribute('href');
-    const alt = a.title || (isUrlText ? '' : label);
+    const parent = a.parentElement;
+    const el = parent && parent.tagName === 'P' && parent.textContent.trim() === label ? parent : a;
+    const replaced = overriddenImage(el);
+    const replacedImg = replaced?.querySelector('img');
+    const alt = a.title || (isUrlText ? '' : label) || replacedImg?.alt || '';
     const section = a.closest('main > div');
     const picture = dmPicture(a.href, alt, !!section && section === main.firstElementChild);
-    const parent = a.parentElement;
-    if (parent && parent.tagName === 'P' && parent.textContent.trim() === label) {
-      parent.replaceWith(picture);
-    } else {
-      a.replaceWith(picture);
-    }
+    picture.setAttribute('data-dm', '');
+    const img = picture.querySelector('img');
+    if (replacedImg) copyInstrumentation(replacedImg, img);
+    copyInstrumentation(a, img); // the Dynamic Media field wins when both are instrumented
+    replaced?.remove();
+    el.replaceWith(picture);
   });
 }

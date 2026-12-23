@@ -1,4 +1,4 @@
-import { createPicture } from '../../scripts/dm-images.js';
+import { createPicture, isDmUrl } from '../../scripts/dm-images.js';
 import { moveInstrumentation } from '../../scripts/scripts.js';
 
 /**
@@ -41,7 +41,7 @@ export default function decorate(block) {
 
   block.querySelectorAll('picture > img').forEach((img) => {
     const url = new URL(img.src, window.location.href);
-    if (url.origin !== window.location.origin || /\.svg$/i.test(url.pathname)) return;
+    if ((url.origin !== window.location.origin && !isDmUrl(img.src)) || /\.svg$/i.test(url.pathname)) return;
     const picture = createPicture(img.src, img.alt, false, [{ width: '750' }]);
     moveInstrumentation(img, picture.querySelector('img'));
     img.closest('picture').replaceWith(picture);
