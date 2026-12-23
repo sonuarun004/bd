@@ -188,26 +188,6 @@
         "value": ""
       },
       {
-        "component": "text",
-        "valueType": "string",
-        "name": "media_image1Dm",
-        "label": "Image 1 – Dynamic Media URL",
-        "description": "Optional. Dynamic Media delivery URL (…/adobe/assets/urn:aaid:aem:…/as/<name>). Replaces the image above and updates without republishing the page.",
-        "value": "",
-        "validation": {
-          "regExp": "^https://[^/]+/adobe/assets/urn:aaid:aem:[^/]+/(original/)?as/[^/?#]+(\\?.*)?$",
-          "customErrorMsg": "Enter a Dynamic Media delivery URL: https://<host>/adobe/assets/urn:aaid:aem:<id>/as/<name>"
-        }
-      },
-      {
-        "component": "text",
-        "valueType": "string",
-        "name": "media_image1DmText",
-        "label": "Image 1 – Dynamic Media alt text",
-        "description": "Alt text for the Dynamic Media image. Leave empty to reuse the image alt text above; leave both empty for a decorative image.",
-        "value": ""
-      },
-      {
         "component": "reference",
         "valueType": "string",
         "name": "media_image2",
@@ -222,26 +202,6 @@
         "value": ""
       },
       {
-        "component": "text",
-        "valueType": "string",
-        "name": "media_image2Dm",
-        "label": "Image 2 – Dynamic Media URL",
-        "description": "Optional. Dynamic Media delivery URL (…/adobe/assets/urn:aaid:aem:…/as/<name>). Replaces the image above and updates without republishing the page.",
-        "value": "",
-        "validation": {
-          "regExp": "^https://[^/]+/adobe/assets/urn:aaid:aem:[^/]+/(original/)?as/[^/?#]+(\\?.*)?$",
-          "customErrorMsg": "Enter a Dynamic Media delivery URL: https://<host>/adobe/assets/urn:aaid:aem:<id>/as/<name>"
-        }
-      },
-      {
-        "component": "text",
-        "valueType": "string",
-        "name": "media_image2DmText",
-        "label": "Image 2 – Dynamic Media alt text",
-        "description": "Alt text for the Dynamic Media image. Leave empty to reuse the image alt text above; leave both empty for a decorative image.",
-        "value": ""
-      },
-      {
         "component": "reference",
         "valueType": "string",
         "name": "media_image3",
@@ -253,26 +213,6 @@
         "valueType": "string",
         "name": "media_image3Alt",
         "label": "Image 3 Alt Text",
-        "value": ""
-      },
-      {
-        "component": "text",
-        "valueType": "string",
-        "name": "media_image3Dm",
-        "label": "Image 3 – Dynamic Media URL",
-        "description": "Optional. Dynamic Media delivery URL (…/adobe/assets/urn:aaid:aem:…/as/<name>). Replaces the image above and updates without republishing the page.",
-        "value": "",
-        "validation": {
-          "regExp": "^https://[^/]+/adobe/assets/urn:aaid:aem:[^/]+/(original/)?as/[^/?#]+(\\?.*)?$",
-          "customErrorMsg": "Enter a Dynamic Media delivery URL: https://<host>/adobe/assets/urn:aaid:aem:<id>/as/<name>"
-        }
-      },
-      {
-        "component": "text",
-        "valueType": "string",
-        "name": "media_image3DmText",
-        "label": "Image 3 – Dynamic Media alt text",
-        "description": "Alt text for the Dynamic Media image. Leave empty to reuse the image alt text above; leave both empty for a decorative image.",
         "value": ""
       }
     ]
@@ -292,26 +232,6 @@
         "valueType": "string",
         "name": "imageAlt",
         "label": "Image Alt Text",
-        "value": ""
-      },
-      {
-        "component": "text",
-        "valueType": "string",
-        "name": "image_dm",
-        "label": "Image – Dynamic Media URL",
-        "description": "Optional. Dynamic Media delivery URL (…/adobe/assets/urn:aaid:aem:…/as/<name>). Replaces the image above and updates without republishing the page.",
-        "value": "",
-        "validation": {
-          "regExp": "^https://[^/]+/adobe/assets/urn:aaid:aem:[^/]+/(original/)?as/[^/?#]+(\\?.*)?$",
-          "customErrorMsg": "Enter a Dynamic Media delivery URL: https://<host>/adobe/assets/urn:aaid:aem:<id>/as/<name>"
-        }
-      },
-      {
-        "component": "text",
-        "valueType": "string",
-        "name": "image_dmText",
-        "label": "Image – Dynamic Media alt text",
-        "description": "Alt text for the Dynamic Media image. Leave empty to reuse the image alt text above; leave both empty for a decorative image.",
         "value": ""
       },
       {
@@ -369,26 +289,6 @@
         "value": ""
       },
       {
-        "component": "text",
-        "valueType": "string",
-        "name": "image_dm",
-        "label": "Icon – Dynamic Media URL",
-        "description": "Optional. Dynamic Media delivery URL (…/adobe/assets/urn:aaid:aem:…/as/<name>). Replaces the image above and updates without republishing the page.",
-        "value": "",
-        "validation": {
-          "regExp": "^https://[^/]+/adobe/assets/urn:aaid:aem:[^/]+/(original/)?as/[^/?#]+(\\?.*)?$",
-          "customErrorMsg": "Enter a Dynamic Media delivery URL: https://<host>/adobe/assets/urn:aaid:aem:<id>/as/<name>"
-        }
-      },
-      {
-        "component": "text",
-        "valueType": "string",
-        "name": "image_dmText",
-        "label": "Icon – Dynamic Media alt text",
-        "description": "Alt text for the Dynamic Media image. Leave empty to reuse the image alt text above; leave both empty for a decorative image.",
-        "value": ""
-      },
-      {
         "component": "richtext",
         "valueType": "string",
         "name": "text",
@@ -412,26 +312,6 @@
         "valueType": "string",
         "name": "imageAlt",
         "label": "Headshot Alt Text",
-        "value": ""
-      },
-      {
-        "component": "text",
-        "valueType": "string",
-        "name": "image_dm",
-        "label": "Headshot – Dynamic Media URL",
-        "description": "Optional. Dynamic Media delivery URL (…/adobe/assets/urn:aaid:aem:…/as/<name>). Replaces the image above and updates without republishing the page.",
-        "value": "",
-        "validation": {
-          "regExp": "^https://[^/]+/adobe/assets/urn:aaid:aem:[^/]+/(original/)?as/[^/?#]+(\\?.*)?$",
-          "customErrorMsg": "Enter a Dynamic Media delivery URL: https://<host>/adobe/assets/urn:aaid:aem:<id>/as/<name>"
-        }
-      },
-      {
-        "component": "text",
-        "valueType": "string",
-        "name": "image_dmText",
-        "label": "Headshot – Dynamic Media alt text",
-        "description": "Alt text for the Dynamic Media image. Leave empty to reuse the image alt text above; leave both empty for a decorative image.",
         "value": ""
       },
       {
@@ -466,26 +346,6 @@
         "name": "image",
         "label": "Image",
         "multi": false
-      },
-      {
-        "component": "text",
-        "valueType": "string",
-        "name": "image_dm",
-        "label": "Image – Dynamic Media URL",
-        "description": "Optional. Dynamic Media delivery URL (…/adobe/assets/urn:aaid:aem:…/as/<name>). Replaces the image above and updates without republishing the page.",
-        "value": "",
-        "validation": {
-          "regExp": "^https://[^/]+/adobe/assets/urn:aaid:aem:[^/]+/(original/)?as/[^/?#]+(\\?.*)?$",
-          "customErrorMsg": "Enter a Dynamic Media delivery URL: https://<host>/adobe/assets/urn:aaid:aem:<id>/as/<name>"
-        }
-      },
-      {
-        "component": "text",
-        "valueType": "string",
-        "name": "image_dmText",
-        "label": "Image – Dynamic Media alt text",
-        "description": "Alt text for the Dynamic Media image. Leave empty to reuse the image alt text above; leave both empty for a decorative image.",
-        "value": ""
       },
       {
         "component": "richtext",
@@ -564,26 +424,6 @@
       {
         "component": "text",
         "valueType": "string",
-        "name": "image_dm",
-        "label": "Image – Dynamic Media URL",
-        "description": "Optional. Dynamic Media delivery URL (…/adobe/assets/urn:aaid:aem:…/as/<name>). Replaces the image above and updates without republishing the page.",
-        "value": "",
-        "validation": {
-          "regExp": "^https://[^/]+/adobe/assets/urn:aaid:aem:[^/]+/(original/)?as/[^/?#]+(\\?.*)?$",
-          "customErrorMsg": "Enter a Dynamic Media delivery URL: https://<host>/adobe/assets/urn:aaid:aem:<id>/as/<name>"
-        }
-      },
-      {
-        "component": "text",
-        "valueType": "string",
-        "name": "image_dmText",
-        "label": "Image – Dynamic Media alt text",
-        "description": "Alt text for the Dynamic Media image. Leave empty to reuse the image alt text above; leave both empty for a decorative image.",
-        "value": ""
-      },
-      {
-        "component": "text",
-        "valueType": "string",
         "name": "title",
         "label": "Title",
         "value": ""
@@ -629,26 +469,6 @@
         "value": ""
       },
       {
-        "component": "text",
-        "valueType": "string",
-        "name": "image_dm",
-        "label": "Image – Dynamic Media URL",
-        "description": "Optional. Dynamic Media delivery URL (…/adobe/assets/urn:aaid:aem:…/as/<name>). Replaces the image above and updates without republishing the page.",
-        "value": "",
-        "validation": {
-          "regExp": "^https://[^/]+/adobe/assets/urn:aaid:aem:[^/]+/(original/)?as/[^/?#]+(\\?.*)?$",
-          "customErrorMsg": "Enter a Dynamic Media delivery URL: https://<host>/adobe/assets/urn:aaid:aem:<id>/as/<name>"
-        }
-      },
-      {
-        "component": "text",
-        "valueType": "string",
-        "name": "image_dmText",
-        "label": "Image – Dynamic Media alt text",
-        "description": "Alt text for the Dynamic Media image. Leave empty to reuse the image alt text above; leave both empty for a decorative image.",
-        "value": ""
-      },
-      {
         "component": "richtext",
         "name": "text",
         "value": "",
@@ -684,7 +504,7 @@
         "component": "aem-content",
         "valueType": "string",
         "name": "source",
-        "label": "Video (MP4, YouTube, Vimeo, Dynamic Media or Brightcove URL / bc:account:video)"
+        "label": "Video (MP4, YouTube, Vimeo or Brightcove URL / bc:account:video)"
       },
       {
         "component": "reference",
@@ -698,26 +518,6 @@
         "valueType": "string",
         "name": "posterAlt",
         "label": "Poster alt text",
-        "value": ""
-      },
-      {
-        "component": "text",
-        "valueType": "string",
-        "name": "poster_dm",
-        "label": "Poster image – Dynamic Media URL",
-        "description": "Optional. Dynamic Media delivery URL (…/adobe/assets/urn:aaid:aem:…/as/<name>). Replaces the image above and updates without republishing the page.",
-        "value": "",
-        "validation": {
-          "regExp": "^https://[^/]+/adobe/assets/urn:aaid:aem:[^/]+/(original/)?as/[^/?#]+(\\?.*)?$",
-          "customErrorMsg": "Enter a Dynamic Media delivery URL: https://<host>/adobe/assets/urn:aaid:aem:<id>/as/<name>"
-        }
-      },
-      {
-        "component": "text",
-        "valueType": "string",
-        "name": "poster_dmText",
-        "label": "Poster image – Dynamic Media alt text",
-        "description": "Alt text for the Dynamic Media image. Leave empty to reuse the image alt text above; leave both empty for a decorative image.",
         "value": ""
       },
       {

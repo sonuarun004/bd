@@ -5,12 +5,9 @@
  *   MP4 (AEM Assets / media bus)   → <video> with controls, or a muted ambient loop
  *                                    (block option "autoplay")
  *   YouTube, Vimeo                 → poster + play button, iframe loaded on click
- *   Dynamic Media video (…/play)   → poster + play button, Adobe player on click
  *   Brightcove player URL or "bc:<accountId>:<videoId>"
  *                                  → poster + play button, Brightcove player on click
  */
-
-const DM_PLAY = /^\/adobe\/assets\/urn:aaid:aem:[^/]+\/play/;
 
 function brightcoveUrl(value) {
   const m = (value || '').trim().match(/^bc:(\d+):(\d+)$/);
@@ -35,8 +32,8 @@ function embedUrl(href) {
     const id = url.pathname.split('/').filter(Boolean).pop();
     return `https://player.vimeo.com/video/${encodeURIComponent(id)}?autoplay=1&dnt=1`;
   }
-  if (host === 'players.brightcove.net' || DM_PLAY.test(url.pathname)) {
-    url.searchParams.set('autoplay', host === 'players.brightcove.net' ? 'true' : '1');
+  if (host === 'players.brightcove.net') {
+    url.searchParams.set('autoplay', 'true');
     return url.href;
   }
   return null;
